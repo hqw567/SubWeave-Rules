@@ -68,8 +68,8 @@
       "target": "mihomo",
       "path": "ads-only/mihomo/full-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/mihomo/full-fallback.yaml",
-      "sha256": "e24a1b1b832279784ea78bf7f41d108eb0895c8821c1266f844afb1bc17797db",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "35951a96e90fb10e17ea6f010d13d8b0df8e585b196faa5414467d29e9804ded",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -85,8 +85,8 @@
       "target": "mihomo",
       "path": "ads-only/mihomo/full.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/mihomo/full.yaml",
-      "sha256": "d25af6f980d8dd43f1996a664787857f93251b07b0cdeb7ad2eb47547ca3b269",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "bc0131265967ced41d2c69c8d30b4f1ff2637f27407d1f5c5efab6a3f997588f",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -102,8 +102,8 @@
       "target": "mihomo",
       "path": "ads-only/mihomo/gfw-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/mihomo/gfw-fallback.yaml",
-      "sha256": "05aaad0226594ab7f3630780a2fcf227991d3130628fd0eee640133136441548",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "1c2c319614e7f8f466e3b582cd0e59930652dde95ec6ed60ef1c1ab29eafc9fb",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -118,8 +118,8 @@
       "target": "mihomo",
       "path": "ads-only/mihomo/gfw.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/mihomo/gfw.yaml",
-      "sha256": "a52efa71391418b7aeeeb5d9408ddd18c1965d9082675fd55006a3bd0e78e92e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "a34f1587a71a244ff646387aa7b2994505491c602545e30727d1cb3ed2cebbd8",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -134,8 +134,8 @@
       "target": "mihomo",
       "path": "ads-only/mihomo/lite-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/mihomo/lite-fallback.yaml",
-      "sha256": "bb8e9e86daeea9d42b0461cfc785541675e38f7908d2c28bfe7b210cf6e9fd44",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "51e00c3ecae9c185d7305d09eb3597a2ff17106d5b23298788988c604d703378",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -151,8 +151,8 @@
       "target": "mihomo",
       "path": "ads-only/mihomo/lite.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/mihomo/lite.yaml",
-      "sha256": "1055af20f3dad23f0886c6050421b7ecb2d36d24f7d29a4453199b05888ace1e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "5318cb59625da6afe718b597b8ea6670c520c1cfb5b156e86e7b9135ab0201bb",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -168,8 +168,8 @@
       "target": "mihomo",
       "path": "ads-only/mihomo/selfhosted-manual-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/mihomo/selfhosted-manual-fallback.yaml",
-      "sha256": "48629483358f340bec03278764a06b22436e0a82fce75e8ca91fdd08dcb91226",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "2267ca13ebfb306258ec929d433bdcdd4ab8fe1ed6c72c2ca291baabc7885c44",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -185,8 +185,8 @@
       "target": "mihomo",
       "path": "ads-only/mihomo/selfhosted-provider-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/mihomo/selfhosted-provider-fallback.yaml",
-      "sha256": "2fd555a50ce14d2c24d36b7a749b5d960b17162ebbf31fccd9741b8107dbeefb",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "06f42c32e455bb988bb54735c2d48c1638be3f4fe5f0d649d07ed8cff25c16a6",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -202,8 +202,8 @@
       "target": "mihomo",
       "path": "ads-only/mihomo/standard-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/mihomo/standard-fallback.yaml",
-      "sha256": "eddf2514780b4785aa27d90fe20bf76e55a283134d351bdcbc0294e2a48f8a35",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "45cc0e532bbec4da00a2ab9e92637d144bd654832230522054bc3f6ba7b9971c",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -219,8 +219,8 @@
       "target": "mihomo",
       "path": "ads-only/mihomo/standard.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/mihomo/standard.yaml",
-      "sha256": "8b3c7b6f2dfc9be1a1f21494e57dbef3f4fdeb7ee5c25e6e6be28054e445a6eb",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "1be9691ec62f2decf6f3e3f7942d79e64628fbcc4ddbb4ad646e2c98125c61ba",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -236,8 +236,8 @@
       "target": "openclash",
       "path": "ads-only/openclash/full-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/openclash/full-fallback.yaml",
-      "sha256": "c0da2f5fd57ed9b17c1fb6dd326f93700331e1e787871c5c2a10903160244a13",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "d22a490d137e195d4f94bc1d591fd02656b93b709eedc1fffdca4e3b9edb4e3e",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -253,8 +253,8 @@
       "target": "openclash",
       "path": "ads-only/openclash/full.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/openclash/full.yaml",
-      "sha256": "129e086020c95f37184a61e9f0e9089d145e58312c17389b76d2842373c82e0f",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "bbd5ad89821185fbf3401a97b08573b21bfc6f72853c5267bcf718a9f722165b",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -270,8 +270,8 @@
       "target": "openclash",
       "path": "ads-only/openclash/gfw-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/openclash/gfw-fallback.yaml",
-      "sha256": "a98f01c702a26f3011a3d9be5548d9017b9a789976cbffce17a6b232c8788669",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "521ea606f65bc8907f10f34bd92663fe798016b9e206dd151be491fa8b8809d1",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -286,8 +286,8 @@
       "target": "openclash",
       "path": "ads-only/openclash/gfw.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/openclash/gfw.yaml",
-      "sha256": "288aaac0540e2f5e7c00295636e4e0440239f2bedb1d0a8d814737da336c0bd6",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "a5295ed27df3e0aded004287b9f7af71c42f96c2f38cf4364a3dbf1313a0c195",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -302,8 +302,8 @@
       "target": "openclash",
       "path": "ads-only/openclash/lite-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/openclash/lite-fallback.yaml",
-      "sha256": "32849c3c2e295a7f4b525d598790cd7b7b173a2a38ae44f316700a7f23be363e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "07f5543aecac94b1d17e106fe4d445fe81e824ab992cbbe16cdd16a402d53d3b",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -319,8 +319,8 @@
       "target": "openclash",
       "path": "ads-only/openclash/lite.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/openclash/lite.yaml",
-      "sha256": "c593d8f7607b222f5e19d55c4c1107801ab3622c3a7044327c6eda5eb2edb42a",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "9bc397adc0890ca991a3279fef0a58d0d63e47222139288427ecfadb660f9d36",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -336,8 +336,8 @@
       "target": "openclash",
       "path": "ads-only/openclash/selfhosted-manual-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/openclash/selfhosted-manual-fallback.yaml",
-      "sha256": "9bc55f6ddd16b3fc2b1f57329a346d51fcb2961d40a9f9fe5bf0cd556e013017",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "4291bda07368b8caf7c64ff193a77d37fed7ff1913f6b97544215f6aad5e8ce3",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -353,8 +353,8 @@
       "target": "openclash",
       "path": "ads-only/openclash/selfhosted-provider-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/openclash/selfhosted-provider-fallback.yaml",
-      "sha256": "0e41881799baf50e402377b73b44cce69d4ed5498db913d687e227aff99cd226",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "eb6cd6ceb4b08a04ae4d2c9fe5bc344eb2a42b1718b8cfb6ffe8bdb70e00d7e9",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -370,8 +370,8 @@
       "target": "openclash",
       "path": "ads-only/openclash/standard-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/openclash/standard-fallback.yaml",
-      "sha256": "de9a648e0d58c73a53167892afea2b7812b9ec1f131d8cc6956b54c5697021c0",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "746b16558a787df5cdde8ca84a03292494e4962c6c65ec39a73912d73e3f9aab",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -387,8 +387,8 @@
       "target": "openclash",
       "path": "ads-only/openclash/standard.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/openclash/standard.yaml",
-      "sha256": "1363b2bd08967ddbe1614b79e623bd050e3df91aa412aecd83b6d1957b6968fc",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "5a623c2786ded2103968a26ce5b5818b28ceaa5530b00b646d75e01f245b2412",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -404,8 +404,8 @@
       "target": "stash",
       "path": "ads-only/subconverter-stash/full-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter-stash/full-fallback.ini",
-      "sha256": "e5899c380e9711a0bc9df4bcf8e6ee5d96de21927509a2934557bc5a6fcbf110",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "0110349697bc62f0903b4fa8034c213553c789b61774790365b7b607bd09e935",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -423,8 +423,8 @@
       "target": "stash",
       "path": "ads-only/subconverter-stash/full.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter-stash/full.ini",
-      "sha256": "ea777f70dce4a695fce654ad089f121c73843d18265b25f591a767572fcc9b3c",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "0e919e6a2414c649fa39831e7bfbbae4ad44cd7cd110b02332a5e0c5549e44f9",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -442,8 +442,8 @@
       "target": "stash",
       "path": "ads-only/subconverter-stash/gfw-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter-stash/gfw-fallback.ini",
-      "sha256": "78a1cc9c1584706235e5576c0ac9378a91900dcdf34969fe087eebb3ce8517d8",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "86c2c6025a511919cd16d7d9de8dde0691a8af6455a43b4c063c20ca3587e1d5",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -461,8 +461,8 @@
       "target": "stash",
       "path": "ads-only/subconverter-stash/gfw.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter-stash/gfw.ini",
-      "sha256": "a0a361d5d123d894d8f6c10e991888bc4bfe3bb59c6dbab3ec33552fbd18e5fa",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "f3da12dedb729ad920a6d4ba9568168ff6d560e8729fcaace8a45fb11d98aa8e",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -480,8 +480,8 @@
       "target": "stash",
       "path": "ads-only/subconverter-stash/lite-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter-stash/lite-fallback.ini",
-      "sha256": "1541495df2ca4a57bd9680125a2114a57b6492a1f2e07e6ecb0d813e9ed2d3fd",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "46c8bcab009d556c791ba66c3deef72be71a3b1beb632089aff30cc6662271fc",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -499,8 +499,8 @@
       "target": "stash",
       "path": "ads-only/subconverter-stash/lite.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter-stash/lite.ini",
-      "sha256": "d23cddf4a276234b85f02ca5ad42050b3891e1e3aa39eb63ca33a5255d679867",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "74c0a303ebc20ab2d6dd15dfd64e68a1ade575bc756bd4b86e621264fbc10186",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -518,8 +518,8 @@
       "target": "stash",
       "path": "ads-only/subconverter-stash/standard-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter-stash/standard-fallback.ini",
-      "sha256": "a873bed55188910f791149e60da512c28962f09acca87ed3eef609c52e0e5242",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "7bf4c41ee776cec169c84e1d60be4a74508edc108f8065986d7ca5b3a4f8477a",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -537,8 +537,8 @@
       "target": "stash",
       "path": "ads-only/subconverter-stash/standard.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter-stash/standard.ini",
-      "sha256": "ab70c157d3661ff55f2144e03fee9d7e61d482890ee243659d44b4a7172079a0",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "8f8c950576019fbf1282bc3fccb85de4927444d475b94dff48cf853d28721ae2",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -556,8 +556,8 @@
       "target": "clash",
       "path": "ads-only/subconverter/full-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter/full-fallback.ini",
-      "sha256": "13597b7b018db2be9fd317448d73e889f96f5066c5e59f725078ee4b9cbc2127",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "e4c10d3f45c22edddb7b9ef6369260012ee5b0004694c33181567d683ab5c163",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -577,8 +577,8 @@
       "target": "clash",
       "path": "ads-only/subconverter/full.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter/full.ini",
-      "sha256": "4cca89b98cad7152d316c9367616289fd1b55babc22ca4cece9536d3776ed8d3",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "dd598879ed4ad14854f9fed35b6bbb154eed55bd29cdffffd4d9098b469405ca",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -598,8 +598,8 @@
       "target": "clash",
       "path": "ads-only/subconverter/gfw-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter/gfw-fallback.ini",
-      "sha256": "f89e18fd12d93cb1b63f050bd43dc473a22a18f45014444d0a35b86e9f03bb21",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "ff657d9728a1189d257e9444c88162a9338c41eb5c86a14cdbb9263249a96a75",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -618,8 +618,8 @@
       "target": "clash",
       "path": "ads-only/subconverter/gfw.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter/gfw.ini",
-      "sha256": "971ab9c0467c49ec46b3b3a9ace06a82a93266bb37e04c0114ba37a94fdf9a64",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "aa61032df1144833f505affe6e18fa05f819462d96edd42a30c377e4c73e889e",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -638,8 +638,8 @@
       "target": "clash",
       "path": "ads-only/subconverter/lite-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter/lite-fallback.ini",
-      "sha256": "a4c27e1627165d9aa3c3691b39ca11cafc4971dd42cf14598a98ae47993fb4f3",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "546a695e306d1d80ddac6c62a4fbc958e8d5b17a18273510638fcd6171650d18",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -659,8 +659,8 @@
       "target": "clash",
       "path": "ads-only/subconverter/lite.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter/lite.ini",
-      "sha256": "c58866c6f6c03dedd6b12eb58d769a562eb0bd74d61179a17f27321787b02fc7",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "2759cbd063e1d6325b0e4bfdcda24e4a1e7c063e2bb1558ec1057a2df63291c2",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -680,8 +680,8 @@
       "target": "clash",
       "path": "ads-only/subconverter/standard-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter/standard-fallback.ini",
-      "sha256": "8c6b66133a19e270018b3d0b809ed2ed662fa823d2ae348d4a367fefa49017a6",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "216616ccaf4562b81a3c5d4a235990056e594917a1a50ad438af34edb835d05c",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -701,8 +701,8 @@
       "target": "clash",
       "path": "ads-only/subconverter/standard.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-only/subconverter/standard.ini",
-      "sha256": "fb2f8a594894fcc2b52333f81c65d3a2989265f764720196da8451477fc055fa",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "a36cb06bc44cf4ff34f054323106797ddb731418b1c46c68f143d7202d2398e3",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -722,8 +722,8 @@
       "target": "mihomo",
       "path": "ads-privacy/mihomo/full-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/mihomo/full-fallback.yaml",
-      "sha256": "abf26d0b02dc2135219ff0469a5fab351ed3844ba629d0d1b8f58ee7e685053e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "9af83df495b2d40539f4fd0e52fcc261b64cf9b897e184d7b8ceff744bebf626",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -739,8 +739,8 @@
       "target": "mihomo",
       "path": "ads-privacy/mihomo/full.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/mihomo/full.yaml",
-      "sha256": "9cdadd9cc94c517d34877cee53f42b216cc4fb591f2b6f7b1ca7b8234c7e78ff",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "1a7a40cf1f62d65fcb590fbe3bc8cc33c89eb81b8cc549e138f29fefc4192eb2",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -756,8 +756,8 @@
       "target": "mihomo",
       "path": "ads-privacy/mihomo/gfw-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/mihomo/gfw-fallback.yaml",
-      "sha256": "c3930325b3223e27f2f42962c2ff05b14379e3e15d1c4a07830578910c9d965f",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "4bed0d9b98cdef25bc73020118c6af0da957f0591fa81f02d28b1c23dcf40786",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -772,8 +772,8 @@
       "target": "mihomo",
       "path": "ads-privacy/mihomo/gfw.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/mihomo/gfw.yaml",
-      "sha256": "461a5a5f32f409d05d4a221ffac55fe340134bcb11c9459e6104f33e3d824951",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "57a4cd5ce6176726349baa4e5246bbecd17ef7d9952511b76205766614f43fe1",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -788,8 +788,8 @@
       "target": "mihomo",
       "path": "ads-privacy/mihomo/lite-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/mihomo/lite-fallback.yaml",
-      "sha256": "702a0169cf46df99b1e554c94b5ac987d9740fbf0487ef6111ef3aa3c1ef23f0",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "36dd04dfc08f4eff22e5f0bdb452bb8f9fafac4f1949e02652bfc30e922c7d6e",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -805,8 +805,8 @@
       "target": "mihomo",
       "path": "ads-privacy/mihomo/lite.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/mihomo/lite.yaml",
-      "sha256": "129b3bcf0f0781a8e35b97f88082193725ec211cdff0c9a6aabedad050dd7bfb",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "abbeca4862eaba6402eeaacccf959c7c393242f3c1ca4ce18e6dc9fa3f6ff25c",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -822,8 +822,8 @@
       "target": "mihomo",
       "path": "ads-privacy/mihomo/selfhosted-manual-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/mihomo/selfhosted-manual-fallback.yaml",
-      "sha256": "74a4a63caea070c6baf4f526fd80194ce550be6e5560e270ce47bc84d0df414e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "3aa514c8a153439ef5ffa7db0f0924c24f5bb1fd79d832b30f835605645c3f02",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -839,8 +839,8 @@
       "target": "mihomo",
       "path": "ads-privacy/mihomo/selfhosted-provider-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/mihomo/selfhosted-provider-fallback.yaml",
-      "sha256": "b59c0afeada244502eb24ca89650a555cebc20eb5d6819da28c3ff54656b255a",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "375f0308ccf1e570bf70128b193d7e77de0c54113426f316ce960fdf92772776",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -856,8 +856,8 @@
       "target": "mihomo",
       "path": "ads-privacy/mihomo/standard-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/mihomo/standard-fallback.yaml",
-      "sha256": "b44014ff56c962b33433c6f9caa5d6c60da97fab7fda952d81c603c73e7b3202",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "394c4fe00691375266db54f64c94f72e758e9585924f6e7028d3941a690e35f4",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -873,8 +873,8 @@
       "target": "mihomo",
       "path": "ads-privacy/mihomo/standard.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/mihomo/standard.yaml",
-      "sha256": "1bb5e410f5ea5cf3fbd23ad7e25e469b7c8f1d5309f77ad4e76472c9764592e2",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "8c9ea6152208c09f3e352896b316a533085f8d0e4655cfa591e1ca1e6764babd",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -890,8 +890,8 @@
       "target": "openclash",
       "path": "ads-privacy/openclash/full-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/openclash/full-fallback.yaml",
-      "sha256": "e05754d7a2aaa55dcbf925046b9bc8f96d003d1d49612972064d4ae434b03580",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "335b64cefcd1343b5c51a67eb72e86b714e361d32b0796ffc2c2ad048f153760",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -907,8 +907,8 @@
       "target": "openclash",
       "path": "ads-privacy/openclash/full.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/openclash/full.yaml",
-      "sha256": "cdcdd47b5d106e9d65c542dea479c48537f9e92f59565479ea866750843aab73",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "92768e713f877e132b54e853921c26c6d3555b72246db2f262c6f71e380018bc",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -924,8 +924,8 @@
       "target": "openclash",
       "path": "ads-privacy/openclash/gfw-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/openclash/gfw-fallback.yaml",
-      "sha256": "979b60010a924efe8f612773fe9060ad472038f97dfce1cec6f9f790d86bca93",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "3b661d8a85c03b776cc04c11b59a407d8bb8377f43a47ec1816bd51cd2e92a6c",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -940,8 +940,8 @@
       "target": "openclash",
       "path": "ads-privacy/openclash/gfw.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/openclash/gfw.yaml",
-      "sha256": "9dc0c33947c012fbbe20c371526d07cd60df9674d684db9ae79c0d02ecca5c1e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "f742123ee805ea69a071c929b64109c2f5beffbbdf485d6eb70669b079de5492",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -956,8 +956,8 @@
       "target": "openclash",
       "path": "ads-privacy/openclash/lite-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/openclash/lite-fallback.yaml",
-      "sha256": "c9733b55d7320dad0688a2ca4682fe09d21e43dc0f24b958e0c444645713be63",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "9e3faa6963f562d95b21da711934e953accfdfa2eb480bd784afc6d1257187db",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -973,8 +973,8 @@
       "target": "openclash",
       "path": "ads-privacy/openclash/lite.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/openclash/lite.yaml",
-      "sha256": "ec330ae04d79a071b3522dc0f164346d8fb1945b4c064d3084eb47e53191b781",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "c4ad1a000d13be531be46cd644deef94129873d063651dce81d79473e9fcc9b1",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -990,8 +990,8 @@
       "target": "openclash",
       "path": "ads-privacy/openclash/selfhosted-manual-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/openclash/selfhosted-manual-fallback.yaml",
-      "sha256": "3a837497c41568ec3d32971dd8096a44f339479e319f2b27cf99dadaf22174e0",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "3592492609be5a99b0b7a18a1f7342b9fbef5bcc791c750a28ccfd7c939273d4",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1007,8 +1007,8 @@
       "target": "openclash",
       "path": "ads-privacy/openclash/selfhosted-provider-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/openclash/selfhosted-provider-fallback.yaml",
-      "sha256": "d1c7108ba457c7af2c7d981f792813573a3e00da14939c99dd85d0ed37d8a8e1",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "f3baba6e7be6e38bfefe19d765437cc7752cd1de6f233cef1ec3d74dd8d9e37e",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1024,8 +1024,8 @@
       "target": "openclash",
       "path": "ads-privacy/openclash/standard-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/openclash/standard-fallback.yaml",
-      "sha256": "0108607a310a848128cc6ab8c45ab9599284bd1a47f0bcfedf1b46c3468cafaf",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "6c6ac609411b9dcaa147a560247b6cb38eb36767ee705b54cd0b7d355a240e22",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1041,8 +1041,8 @@
       "target": "openclash",
       "path": "ads-privacy/openclash/standard.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/openclash/standard.yaml",
-      "sha256": "20965995d411f929407664daa099dc2bb824764dd27f15c2688470ae117e994c",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "fb87248984c4d1be60547ba8beec0b099bcb75d469c04226f087b1e67fb42ba6",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1058,8 +1058,8 @@
       "target": "stash",
       "path": "ads-privacy/subconverter-stash/full-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter-stash/full-fallback.ini",
-      "sha256": "ac6e8c0e6ac069f52af9edee76be1746d1fc7de8c9cb709f88eb1ca827d88712",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "18a3fd3810c7f819b729d50e7d8212eec6ebef1b620aeb6b2a95e8e53b3a6b00",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1077,8 +1077,8 @@
       "target": "stash",
       "path": "ads-privacy/subconverter-stash/full.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter-stash/full.ini",
-      "sha256": "10dd028a663524ed7d256686e55b815ca24ef8f2a142eee638c74d6c46554150",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "afbb4407bdaa50651aac324a7c79341ed1a729e6c09072880024d43ddcedf6c7",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1096,8 +1096,8 @@
       "target": "stash",
       "path": "ads-privacy/subconverter-stash/gfw-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter-stash/gfw-fallback.ini",
-      "sha256": "1a778ec5c363cf182fa842081c0df411b9e75bcd742cfcbd738fef66afaf2e01",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "12cd440a61e2a7803d8b83ae90d5f1e5d726d50e983a3105d090a8061751f9db",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1115,8 +1115,8 @@
       "target": "stash",
       "path": "ads-privacy/subconverter-stash/gfw.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter-stash/gfw.ini",
-      "sha256": "bb9e14b915de2f742dcbb4f311abb76d712720867b2d2601f99090998f170ec5",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "ad9997039723d5839fa9f9badf14745a396d90a5f055c1d3b7b4513bb3458fb0",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1134,8 +1134,8 @@
       "target": "stash",
       "path": "ads-privacy/subconverter-stash/lite-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter-stash/lite-fallback.ini",
-      "sha256": "ee227975d39fd9022743a1e6fd1919b57eef3ff6e47902692bb6c641ef57eb90",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "d9af264317b898587d4aff6ea7d35498707a6f0ca21c650ee6882acbffc9f081",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1153,8 +1153,8 @@
       "target": "stash",
       "path": "ads-privacy/subconverter-stash/lite.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter-stash/lite.ini",
-      "sha256": "44912c5c52104fed91184810549aa2d1ea00924f2535f15483843870ee91419e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "70baaaf1b180e780186ece8b1b5ce5da4c6fd42a5a87b6b1c3a2f550793e00ef",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1172,8 +1172,8 @@
       "target": "stash",
       "path": "ads-privacy/subconverter-stash/standard-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter-stash/standard-fallback.ini",
-      "sha256": "8abb5278a4b87552dbffd9b8afc349d5bc362da5b655cb9788b8ddeb1ed8bb94",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "9779a55e85849a3ea31b5fa6293428eb108d402bd5e4f3a4b37ebfb44b86c725",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1191,8 +1191,8 @@
       "target": "stash",
       "path": "ads-privacy/subconverter-stash/standard.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter-stash/standard.ini",
-      "sha256": "e8134fdce7bdd4a4fd6b4381b5752c562e16a59d1a15e390b5593c3e0953eb1b",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "168241cc105f4abb02d15dca9868228b6611388e4499283689ca2813490868d5",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1210,8 +1210,8 @@
       "target": "clash",
       "path": "ads-privacy/subconverter/full-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter/full-fallback.ini",
-      "sha256": "437ff02b93ad3c065010fd30da16c443cc70d9b91e05dfbc0b02156e8e34de14",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "400394da2624a74be14586496996fd67b89655d063b7b303de76b954e3880d7b",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1231,8 +1231,8 @@
       "target": "clash",
       "path": "ads-privacy/subconverter/full.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter/full.ini",
-      "sha256": "20b6bf108096b600f9e05cabc7fd2540a6d8311eb7ed04515d6d150e87bd597b",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "6d4012e492fd8b484deb6df2191aa02744902510c5198d7063fdff989b5ef704",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1252,8 +1252,8 @@
       "target": "clash",
       "path": "ads-privacy/subconverter/gfw-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter/gfw-fallback.ini",
-      "sha256": "1f4e97bd823cdf4345bf434ae4967cce4b2afc51ec443bdaade438de3a718f8c",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "5fa0a2a57501430caa80d9c76192008ba52daa996d9937645f510f854daf95fb",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1272,8 +1272,8 @@
       "target": "clash",
       "path": "ads-privacy/subconverter/gfw.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter/gfw.ini",
-      "sha256": "803969a9b65675c54054cc25cd5b3fd45ed4642c37df9265bee0b1917f93cfea",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "1828aa7f828d010f96d7708180a1d0ef115fe00d3981754c88605292cc16edff",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1292,8 +1292,8 @@
       "target": "clash",
       "path": "ads-privacy/subconverter/lite-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter/lite-fallback.ini",
-      "sha256": "70dbd80705b6f3d6dc0957c7adf5470c1a71e1fb979b8a5b1dcf3eb97fb619d3",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "c20730b82d18f039f29ca19a77a544bf9887e575d8de962dabd6d6b05c0c6146",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1313,8 +1313,8 @@
       "target": "clash",
       "path": "ads-privacy/subconverter/lite.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter/lite.ini",
-      "sha256": "85ed43ded0295623f0dc59addb519b2793dd4156faf34ae0e1cd21c4d2c08e76",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "b8e78cef1163929c2919a647fa1feb54bd8f287df627415b3dfa778c41e18277",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1334,8 +1334,8 @@
       "target": "clash",
       "path": "ads-privacy/subconverter/standard-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter/standard-fallback.ini",
-      "sha256": "0bfe668c68060d2b1c559d4e7a197dae7e059d8eb2aa3eabe845d5ed9c9a42b0",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "824882d11f8e339182b7202b19ac9b3f5af40564e6ee675b3f09dd3036121381",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1355,8 +1355,8 @@
       "target": "clash",
       "path": "ads-privacy/subconverter/standard.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-privacy/subconverter/standard.ini",
-      "sha256": "871621a0f51b0c057d933c71fbbac12b17c7e6028856c46cc0127c97e1a42414",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "5772a6cfc8f28f142f3826299f5fb38767ddb03f01553b04cf1a173fca4abdbd",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1376,8 +1376,8 @@
       "target": "mihomo",
       "path": "ads-unwanted/mihomo/full-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/mihomo/full-fallback.yaml",
-      "sha256": "ddb8e2c75e117b103bc4c78fa0d046905e98aec875a269bfa46d5f7abcc91569",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "7b71950750594521391262549c7270c723b5dfcd449fa3a3adf96ceb0ca57549",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1393,8 +1393,8 @@
       "target": "mihomo",
       "path": "ads-unwanted/mihomo/full.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/mihomo/full.yaml",
-      "sha256": "7433e03aeca9516ef3579f670e6b2a38111c0ebebd563ba0791d2ea73166d26e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "e74319077c43ecfecea5f495798e087b4227a7ffe069da856852d2624553c6e0",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1410,8 +1410,8 @@
       "target": "mihomo",
       "path": "ads-unwanted/mihomo/gfw-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/mihomo/gfw-fallback.yaml",
-      "sha256": "244b955bcfb85dd4eda3580606d371e230f94b9fedbdf68e0c19dba6782103cc",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "3d42d3deca4cd01678300bd75c4580d849246ed654a872763655948c412dbff6",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -1426,8 +1426,8 @@
       "target": "mihomo",
       "path": "ads-unwanted/mihomo/gfw.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/mihomo/gfw.yaml",
-      "sha256": "f4f152d3412bb10b1a6cad85cd5333131092aa78ec33dd7410780d937f39690b",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "0ed94b9ea48e5aaa34cfa7b8495274f0375d78e52e3981eb246f4a3718b7d0eb",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -1442,8 +1442,8 @@
       "target": "mihomo",
       "path": "ads-unwanted/mihomo/lite-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/mihomo/lite-fallback.yaml",
-      "sha256": "e79d2234de45eadb01b877d5bdcd8eeb32629c83e8980de67be7a5a8053d245c",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "0e43d9090b6204354bb1098ef1d438dedc6cdaee0776cf2e56947d21aca4df4a",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1459,8 +1459,8 @@
       "target": "mihomo",
       "path": "ads-unwanted/mihomo/lite.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/mihomo/lite.yaml",
-      "sha256": "27fcad34fb36e56f9cb134266811e6984e51a5facb5e4883fb87614e836b4e10",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "eb0a3bc97055dcab676a3cf11bcb19e56e0db7beb9e090181967f67564c28a50",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1476,8 +1476,8 @@
       "target": "mihomo",
       "path": "ads-unwanted/mihomo/selfhosted-manual-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/mihomo/selfhosted-manual-fallback.yaml",
-      "sha256": "b73bdc4590c91052aefdf66abe45ef09b0b52ed46428a3904749fc489a175a43",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "50d9c0bccbd0b637171b7855b7cbbf41db84c09d47779dbf49b1239c7cab8ce6",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1493,8 +1493,8 @@
       "target": "mihomo",
       "path": "ads-unwanted/mihomo/selfhosted-provider-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/mihomo/selfhosted-provider-fallback.yaml",
-      "sha256": "6bac9b1ca7e1642b2b15585a0a505786068567e9a438577c80d65c7bf09ff046",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "b7583bcf6b6a9fcfbf2b53e767eef7447527910cc61bb5d95577e7e89a6f0451",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1510,8 +1510,8 @@
       "target": "mihomo",
       "path": "ads-unwanted/mihomo/standard-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/mihomo/standard-fallback.yaml",
-      "sha256": "94bb6345cdb186f63c6c2a4466df7ed0abad66503a9831605be4b6f26b13db30",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "96546a5bd262104ca94ef49fdd5da74ae34ae4dca7dc6f6d0bfac56166a1b47e",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1527,8 +1527,8 @@
       "target": "mihomo",
       "path": "ads-unwanted/mihomo/standard.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/mihomo/standard.yaml",
-      "sha256": "217982424855e2d30ccc1f4b5ce0ab990806c6138ac65f9cfc92bb4049f8d94c",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "cf5b26c44500f63315f0feed2107635bf9cb5f001c6eb0a356b98d1ca38d98c4",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1544,8 +1544,8 @@
       "target": "openclash",
       "path": "ads-unwanted/openclash/full-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/openclash/full-fallback.yaml",
-      "sha256": "569f923b97d841598419315db4905964853c7f99b6bf09717629f6705909c025",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "ced2131d78e4e3a91d3dc909144e648ab8febb79cdf6f18e86fcbf3a6c8435a9",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1561,8 +1561,8 @@
       "target": "openclash",
       "path": "ads-unwanted/openclash/full.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/openclash/full.yaml",
-      "sha256": "2627c493de1c64969f406a43e4b7dbc1e65648525e9972c9d9ea671ec98e87b0",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "5f36d64343eb26c12d0847fb637f4da875de28bdfcf55dd84b0f342096ba0941",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1578,8 +1578,8 @@
       "target": "openclash",
       "path": "ads-unwanted/openclash/gfw-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/openclash/gfw-fallback.yaml",
-      "sha256": "54c9678638887f06187a45ff44b876c43c9f6ab89097ec0c22a6804a9076d8c9",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "38a570871586e6b0aa73b8687159e0f2beb7c9dd891591151772456aa7390132",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -1594,8 +1594,8 @@
       "target": "openclash",
       "path": "ads-unwanted/openclash/gfw.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/openclash/gfw.yaml",
-      "sha256": "ebfc6e555f65d309b6ef7d54410c99730dfdf9638ccfd9f562770f16198e772f",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "9c2b994d6cedd0483e120dc7bc4cecbe57288062ba3cb7e80fb3615d1e4f16db",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -1610,8 +1610,8 @@
       "target": "openclash",
       "path": "ads-unwanted/openclash/lite-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/openclash/lite-fallback.yaml",
-      "sha256": "3c3d03d30b37b448c96818e5c17e7c79401628a717e40ff98ec016422b93612a",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "fdb21fc69c54d35100badc6f5b9192928fedcbb519a9573b27dd354970425758",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1627,8 +1627,8 @@
       "target": "openclash",
       "path": "ads-unwanted/openclash/lite.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/openclash/lite.yaml",
-      "sha256": "a8b6ab1dd9f5a59c6f37bceddc1219f40c49fc7754abc4f9575d57586d7a851c",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "d1f08e9983867840603e52f2c0a9667d0199f4f1e41d8d01eeae01f14e7ad709",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1644,8 +1644,8 @@
       "target": "openclash",
       "path": "ads-unwanted/openclash/selfhosted-manual-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/openclash/selfhosted-manual-fallback.yaml",
-      "sha256": "bfee24dcee8b2a2329d3de2d87d999568b3622fb3dd5320e9d2418ffa5de3428",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "b9855aecb9769d7515835a16aa6bc86ba1a2083018f4c88f6f6bca3908636d41",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1661,8 +1661,8 @@
       "target": "openclash",
       "path": "ads-unwanted/openclash/selfhosted-provider-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/openclash/selfhosted-provider-fallback.yaml",
-      "sha256": "e4483442e587935093bddfc2441bf99d1e43ee3afbc5eae44c223afd0a647766",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "3d261e6b09aa048601c1544ca610f1afb1297ec80f36c6a217251739c3ea6232",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1678,8 +1678,8 @@
       "target": "openclash",
       "path": "ads-unwanted/openclash/standard-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/openclash/standard-fallback.yaml",
-      "sha256": "66e23842276cf7ce0fc6f9b54ef3746c76accfd640403b51d9fe9b4ca0554cb2",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "47fff8fb3cb865956e9d24b845860b009c61f1e1f3410ef62a07eab600829e83",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1695,8 +1695,8 @@
       "target": "openclash",
       "path": "ads-unwanted/openclash/standard.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/openclash/standard.yaml",
-      "sha256": "cb74b3f772c92f21768a7fe1494f4ed4f0277a44a5a66127a7e4c410659c35dd",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "7a7fe940beeccd971cf82f84c3a05b3d509b294f7727e1b948e5db839565752b",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -1712,8 +1712,8 @@
       "target": "stash",
       "path": "ads-unwanted/subconverter-stash/full-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter-stash/full-fallback.ini",
-      "sha256": "7cc0aee79d1b438c1a88fad00439398a94afec69e30979db5302e73f98b59e65",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "9561031ab83e884e88cb94da9f7f269086b36bbe2f8cf655081eac81eacda693",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1731,8 +1731,8 @@
       "target": "stash",
       "path": "ads-unwanted/subconverter-stash/full.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter-stash/full.ini",
-      "sha256": "99181e65caf357d0ff393ed72c1654bb68d8dbeaee6a15ed79c79bf0e8bec96d",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "d6d0f89d032da74c9cb95aff8ee6a7050e42016f76518a05fa3c6ccd51a2a961",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1750,8 +1750,8 @@
       "target": "stash",
       "path": "ads-unwanted/subconverter-stash/gfw-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter-stash/gfw-fallback.ini",
-      "sha256": "3c1c9e2436026911675d266183d9bcf702f0d51442dd561e09742d1762ecb762",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "6388c3f99b6b7b960177e12af153cba76fc4ce97108b0bbe5e52fdd115e3a62b",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1769,8 +1769,8 @@
       "target": "stash",
       "path": "ads-unwanted/subconverter-stash/gfw.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter-stash/gfw.ini",
-      "sha256": "f83b0e8352386557f6dbaac929d1220a4c36de13d24c98fff29e13385aa8c096",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "12ad9054d45848b41c4b2487eafb0a21d5e17c1f2aa78cd4d8110aafd099f74e",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1788,8 +1788,8 @@
       "target": "stash",
       "path": "ads-unwanted/subconverter-stash/lite-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter-stash/lite-fallback.ini",
-      "sha256": "b11c906df1ba7270441d41fe7ec500f4e2b56df4c042ca48f20dd416ca7c0e24",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "b96874fded44db710ffa6bdd04325d92b076e423ff18d27ac17e5987e4731395",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1807,8 +1807,8 @@
       "target": "stash",
       "path": "ads-unwanted/subconverter-stash/lite.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter-stash/lite.ini",
-      "sha256": "33216d41c8fbd50b8823ee1b614999b5e295f1914ff0036c3480dead7716e0d7",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "11b7a228a9026a11f08bd0ce21d36895d8d4af31c1bdb393c0581b94975097b5",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1826,8 +1826,8 @@
       "target": "stash",
       "path": "ads-unwanted/subconverter-stash/standard-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter-stash/standard-fallback.ini",
-      "sha256": "419dbb6689097c7041b2e65f9043ecc0d0ed47c57f16bb30f63e2f6e894b4697",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "429f6c1867910e214eb80d7528474cd8364990f696d7ffa169e94b230918c176",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1845,8 +1845,8 @@
       "target": "stash",
       "path": "ads-unwanted/subconverter-stash/standard.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter-stash/standard.ini",
-      "sha256": "a639890fbdbc7f109fc279cdf1f2505185dac0b61210ae50e7b37e3c9a58dee8",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "3fe5e07be642a3f73ecadf0f7bc6ab6b0b633c5f4672aff90e70f66fc9141927",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -1864,8 +1864,8 @@
       "target": "clash",
       "path": "ads-unwanted/subconverter/full-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter/full-fallback.ini",
-      "sha256": "1a9e6c6b4114006d1eb7f00140a044a2f5b7e6025a949545c70182cc07623b68",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "f20eece46e7718a945675409ab8b403df1458f525ac73e3fa8c16cb7bd919188",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1885,8 +1885,8 @@
       "target": "clash",
       "path": "ads-unwanted/subconverter/full.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter/full.ini",
-      "sha256": "3bb7aba9c02e5fcaa34db49b8727a14c3f350eb4a2d075869db39df1b102d2d3",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "94fcead676e653b81e7cf7ba3b837d9bb4b4a9d62bebe4d1ab55960e94bfce0a",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1906,8 +1906,8 @@
       "target": "clash",
       "path": "ads-unwanted/subconverter/gfw-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter/gfw-fallback.ini",
-      "sha256": "bd741a3c0ac3545eb32c729c561d221af8bf823ab89d1c0e54742f61adfed174",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "2737457250ddf5dfa04c492b5f9ca7daeba495661530155f35064b4913995e44",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1926,8 +1926,8 @@
       "target": "clash",
       "path": "ads-unwanted/subconverter/gfw.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter/gfw.ini",
-      "sha256": "1f55099db187e614e0f55e48d82d4bf421f4405f0f9ec829385d7ce015dc3525",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "0b3cca09354781615210f09579721e8d2ae9f59bfbbb00f8692ead3a6e914a20",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1946,8 +1946,8 @@
       "target": "clash",
       "path": "ads-unwanted/subconverter/lite-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter/lite-fallback.ini",
-      "sha256": "bd71e5fdeb3f310f22b69721cedae496914aeafee49d70abd66f760826ab6685",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "ed6debc6a75f4d20fdaf65d633adaa00a4ba2f77f833ee9ad81b2949f5243f52",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1967,8 +1967,8 @@
       "target": "clash",
       "path": "ads-unwanted/subconverter/lite.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter/lite.ini",
-      "sha256": "411f26d5507ed464f364a335b5371a688baeaa1e498b190ad5bf3510b967179b",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "fa488800b2e7b2408a1540fa0ff3c6816f2eb39ec884ca8487842f191c280494",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -1988,8 +1988,8 @@
       "target": "clash",
       "path": "ads-unwanted/subconverter/standard-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter/standard-fallback.ini",
-      "sha256": "d05d4bf7977ff6d86c0fcca0812195a00cd3aa46f4b40746d828bd8d6164358a",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "b2fddd6cdf3c1704b52ae9ac3b793c8fe73ecfe4ef00a4505c76c53ccd97c652",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -2009,8 +2009,8 @@
       "target": "clash",
       "path": "ads-unwanted/subconverter/standard.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/ads-unwanted/subconverter/standard.ini",
-      "sha256": "19ab72894ebdc55569a564cf0d60e41b4cf744668837fb95fc120efa9442b8e4",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "c895fac88a9f365eb2e90681d853658f544565048b6362f0fa73e6cce313663d",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -2030,8 +2030,8 @@
       "target": "mihomo",
       "path": "custom-only/mihomo/full-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/mihomo/full-fallback.yaml",
-      "sha256": "ea09991fb25285758a01aadf35a9ba3ec69dca2eb33a9e64ca58aca9dd703f54",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "48e81dc38f35f0bf39356f04e9b7315f392a614211d967984be0bda27928a0fe",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2047,8 +2047,8 @@
       "target": "mihomo",
       "path": "custom-only/mihomo/full.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/mihomo/full.yaml",
-      "sha256": "dafb798f90b751175118bfcff1bae300557434e345d3911b0cfab6e3101c51f3",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "c083625cda300f9df216d63d008d566c768277a52c70218d8fab2d87ba8692f1",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2064,8 +2064,8 @@
       "target": "mihomo",
       "path": "custom-only/mihomo/gfw-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/mihomo/gfw-fallback.yaml",
-      "sha256": "015a0723e18b1b79601694a797264ec46557aeac3a070a69532d8248333cd410",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "54c5201eaefd5d9058a6632246600453933ed1ee363acc18378d8c75a9e493cd",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -2080,8 +2080,8 @@
       "target": "mihomo",
       "path": "custom-only/mihomo/gfw.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/mihomo/gfw.yaml",
-      "sha256": "faff3533d64d9107270d4df3f114575ea8c0f9592cb1c750ecff356a4989a5bb",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "003b9a493b704a8bd4dae0806f680f06abd1b7f3deedea58dce379f358b5f62d",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -2096,8 +2096,8 @@
       "target": "mihomo",
       "path": "custom-only/mihomo/lite-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/mihomo/lite-fallback.yaml",
-      "sha256": "2fbddfe397d5d26f7bf5a0d2e098615dd241aace731dedd6c8d800607e852027",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "f8fd00350c0ad75d8ffc91da42911afa353e60baab6c19146f46d2f22ed0f030",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2113,8 +2113,8 @@
       "target": "mihomo",
       "path": "custom-only/mihomo/lite.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/mihomo/lite.yaml",
-      "sha256": "7da99a2e976f6f475204af491625d94fa8b4f6169404d57eb24553ac19a6b7ab",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "16d34021207c790425427e4a495c839bf5ff618ea0301335a29fc4ceb1728d2b",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2130,8 +2130,8 @@
       "target": "mihomo",
       "path": "custom-only/mihomo/selfhosted-manual-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/mihomo/selfhosted-manual-fallback.yaml",
-      "sha256": "785f108c68575ef1edd0b0cc9e7724ee2f300117e08c4c6c060a628c6264875c",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "2689db119c825279c58106d18cd303e8fda8f57746f47c9d88a0013a80e0add9",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2147,8 +2147,8 @@
       "target": "mihomo",
       "path": "custom-only/mihomo/selfhosted-provider-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/mihomo/selfhosted-provider-fallback.yaml",
-      "sha256": "c4916d8e622b01c5680c3120b15cda78d254eb2220a809280a5df8a474baca34",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "ad0bb7e43221f22f3e7dbaa61a6e4c6d4bdceb9de46a24aeb4e783c68d05f9c0",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2164,8 +2164,8 @@
       "target": "mihomo",
       "path": "custom-only/mihomo/standard-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/mihomo/standard-fallback.yaml",
-      "sha256": "f6141156095bf44cec5e022bffe43997299b4373618416ba4e14d073bb116c04",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "00ac391b8ebfd44d6a4e1d3f4c828d33a80b27ab5c65b844af4244f9adc8ec28",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2181,8 +2181,8 @@
       "target": "mihomo",
       "path": "custom-only/mihomo/standard.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/mihomo/standard.yaml",
-      "sha256": "e055252a1ff3fc1f1aaff452fee04b98cff72ee5e49e064f7f88f69a9ae3f7c6",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "aa74552f6082232d54d1602882beffa21fbbe706008a7b0dc6f37f3d9861e85b",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2198,8 +2198,8 @@
       "target": "openclash",
       "path": "custom-only/openclash/full-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/openclash/full-fallback.yaml",
-      "sha256": "4373d7ab1849aafc33674955a9d73cdc28ed7e3c0fe1b571f80a8e0d4e00489c",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "435da2ce2d6f3869e858f61d17247e9d6bfe7bc24d00af31a7058d5c53c72222",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2215,8 +2215,8 @@
       "target": "openclash",
       "path": "custom-only/openclash/full.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/openclash/full.yaml",
-      "sha256": "7b09f24000ffd0a4f2df4aaafa3fb2f685d6448294432c1886a2cde4c04715e1",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "4f912034abee7d61446bd4d7385effa61defd473af12864b09ae45795c919f24",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2232,8 +2232,8 @@
       "target": "openclash",
       "path": "custom-only/openclash/gfw-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/openclash/gfw-fallback.yaml",
-      "sha256": "7c395476a44d392db07a13f7ffd99d855387f8396100fb3779224c481f254352",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "3d768330d77f991f0b63ee4facf230d819e2697acdfb615800d3b26310f786af",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -2248,8 +2248,8 @@
       "target": "openclash",
       "path": "custom-only/openclash/gfw.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/openclash/gfw.yaml",
-      "sha256": "9b0e98736a535bebcbc3c0965ba4371ab95f44ae67d5aa8b1fedaa828693d5c5",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "d4a5feb10fed2b163085e402acf2ea41d3d6f08badc0da82531ddb8f6a404476",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -2264,8 +2264,8 @@
       "target": "openclash",
       "path": "custom-only/openclash/lite-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/openclash/lite-fallback.yaml",
-      "sha256": "15d5383826707eafec66a6680fe2f21280fc0e077d5745ee29372f29609c7b78",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "27adf6895f58f6ede0a398accfb459e67247eac7eabde418d419b497f51c3b0f",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2281,8 +2281,8 @@
       "target": "openclash",
       "path": "custom-only/openclash/lite.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/openclash/lite.yaml",
-      "sha256": "d15aea0dc85ea0017b60df794038fb8374f3f5d31a7ac6262968b43ccb64e7f1",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "714002494132bca522059eb18986b1c4484d7ad4e964f3c5f66db6fc29326f90",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2298,8 +2298,8 @@
       "target": "openclash",
       "path": "custom-only/openclash/selfhosted-manual-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/openclash/selfhosted-manual-fallback.yaml",
-      "sha256": "0949715a1bf1e864e678aafbe62867825d16023343f348dd3e50180abfa35a9e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "db806010901fd8235dc1db529bc634e4e5bc4a5c684c6b3750976f82af13e9ec",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2315,8 +2315,8 @@
       "target": "openclash",
       "path": "custom-only/openclash/selfhosted-provider-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/openclash/selfhosted-provider-fallback.yaml",
-      "sha256": "f7cc17d5b40fdce186a867b2d92ca075f7d43edd0e941d30f9beaa91202fc696",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "e1456f5b896220002cbf267e61e72cf177a3a367b753d2074d355435239b453e",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2332,8 +2332,8 @@
       "target": "openclash",
       "path": "custom-only/openclash/standard-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/openclash/standard-fallback.yaml",
-      "sha256": "5ebeba32c77ae6f98c19d7de428faa51f585b5f5efe30deb049516f8d4df4e13",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "3e12b983c98d9cf16dea0f51278349e0da0eecafff51c900ce5da7160d72ccab",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2349,8 +2349,8 @@
       "target": "openclash",
       "path": "custom-only/openclash/standard.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/openclash/standard.yaml",
-      "sha256": "72bc6e6a8ff7519450acd1770ca7b95497cc2e0b8e3dc59b9b2e59e519205d9b",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "4f4374a8e13ea0b31b314df44c69d2d09bf918987b8d0c1bf400a6edebbb4da5",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2366,8 +2366,8 @@
       "target": "stash",
       "path": "custom-only/subconverter-stash/full-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter-stash/full-fallback.ini",
-      "sha256": "a15906397304051a752f9b32e687aa472cbc86d223ef8f708aeb018f74562aa0",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "a59016d8b7aa050ffbabc7400bc00cab6d8e5010a22874e51e3285a1a140bf92",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -2385,8 +2385,8 @@
       "target": "stash",
       "path": "custom-only/subconverter-stash/full.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter-stash/full.ini",
-      "sha256": "6ee9251f67fdd59d05536a69f56954394f1baa147b1ce018912e12f6f1a062b7",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "8165a341fbe8a7705a0ed0fe08bdb5f3195ce04c02c2d827a1c647bab695b758",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -2404,8 +2404,8 @@
       "target": "stash",
       "path": "custom-only/subconverter-stash/gfw-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter-stash/gfw-fallback.ini",
-      "sha256": "a1dc24fa596a9db4e9ec24ea0c88eb8e8b1314bf1e09e3865c57220000357f72",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "8dfc3fdafce6859f8f91901486f52c05e445686e887dcbbdf136a941ba40c971",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -2423,8 +2423,8 @@
       "target": "stash",
       "path": "custom-only/subconverter-stash/gfw.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter-stash/gfw.ini",
-      "sha256": "9017da8aa2e8f51b50a790522a6e160a5ca9a90967596ec560c05be51b616da0",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "fc1cdb9deaed1022ffae92054c26306c1087174ae77220461af1695bebfa7dce",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -2442,8 +2442,8 @@
       "target": "stash",
       "path": "custom-only/subconverter-stash/lite-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter-stash/lite-fallback.ini",
-      "sha256": "fd2f6ef447905e37a5729da64e24a6375ce9dd70c2282c3f06ba19738bb5c159",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "d31fdb78fb48d55de0d5d344d6de862aee0c704d8f88d60359df79d6505e290d",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -2461,8 +2461,8 @@
       "target": "stash",
       "path": "custom-only/subconverter-stash/lite.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter-stash/lite.ini",
-      "sha256": "1260542c2f686df137a25f726bada84f5792d4c6348f12d6b3eb32dd268651f9",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "e1a2574dbc5473821a73a9ed4bc94c9af2240875ad3aecce8238ff6368cc7773",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -2480,8 +2480,8 @@
       "target": "stash",
       "path": "custom-only/subconverter-stash/standard-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter-stash/standard-fallback.ini",
-      "sha256": "b88ec88fce735a9d71b2a856d8f18902cde85524af1661aada79795ec3eb21ea",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "10f564cbd35bd9df75e9e45c93d96393856cc78cb258f20c1fc3c4590aec158e",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -2499,8 +2499,8 @@
       "target": "stash",
       "path": "custom-only/subconverter-stash/standard.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter-stash/standard.ini",
-      "sha256": "8810a8b8a991fafb0c9a9834a51895157ed99e057719a1ad0ead1f0a51f13723",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "412fa1806ce44920c354d13dee7644ea88bfa8f302692c9a4698e65479de3b1a",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -2518,8 +2518,8 @@
       "target": "clash",
       "path": "custom-only/subconverter/full-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter/full-fallback.ini",
-      "sha256": "c0b3ebddb28bdbad478bcfb4a5b0225d718febffd1d4686b1df841d69fd13759",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "4642e015e8588ef2d4ec74fc3431a927118e7995aca0df94e775da59180e3dcc",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -2539,8 +2539,8 @@
       "target": "clash",
       "path": "custom-only/subconverter/full.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter/full.ini",
-      "sha256": "3009f87846769b7faa6ef0dd23bab30e9e8c419e6c078c95a5f09787fc34b1c5",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "1920597f6771348394139b0ae870300df7ce2b6388abb23a6dbc7470e9931932",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -2560,8 +2560,8 @@
       "target": "clash",
       "path": "custom-only/subconverter/gfw-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter/gfw-fallback.ini",
-      "sha256": "8cf884f1322e815876d9aba4b1dca0cdf454b614bbd2eeee4049a5934a10f891",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "3437632f00dc38ebbe5339cd186384369e0ef842267664a92137ad1b254e8127",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -2580,8 +2580,8 @@
       "target": "clash",
       "path": "custom-only/subconverter/gfw.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter/gfw.ini",
-      "sha256": "339f7905d7161814a588de0f85f405be115ae97a53b7cf78aa16567b246fadb3",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "4122c15ab0cb06882462188f4beea33e2b7e96f128aab3d42e286738a18de812",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -2600,8 +2600,8 @@
       "target": "clash",
       "path": "custom-only/subconverter/lite-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter/lite-fallback.ini",
-      "sha256": "e9f140ae42a1a44bc4d0e02c55f95429a5b6107cb29676b8ce71213fa56a0405",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "115bc3094393a0aa0f50ebf7332ba025b5ba6aa9e340db123344099c7395fb85",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -2621,8 +2621,8 @@
       "target": "clash",
       "path": "custom-only/subconverter/lite.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter/lite.ini",
-      "sha256": "29118eb45bd8244d69317f42ffd58aeaf16cead01eeb2ec5147ad63a536c1054",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "7dfebb3ff31265dca137e6d46865ddce39e7d245ea02a7800c0d3694b58d3e40",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -2642,8 +2642,8 @@
       "target": "clash",
       "path": "custom-only/subconverter/standard-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter/standard-fallback.ini",
-      "sha256": "e83a88351f6a7cb170aa1b00f10cbab5528c2a10bfd661c4fe62f22f2c7cc1cd",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "cb5d66c5cf6dd4093eea8d0303c50ab7320dc7568746df3c3569352e47a80dec",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -2663,8 +2663,8 @@
       "target": "clash",
       "path": "custom-only/subconverter/standard.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/custom-only/subconverter/standard.ini",
-      "sha256": "51a39587dafcdb4a8dbb7db220be43a9c9faa0405b6d9ce1b72cb1d563ff3297",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "f6f582deb470b8e278eecbaf8f9107ec878b835b2e98bcae0a21a034fe606136",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -2684,8 +2684,8 @@
       "target": "mihomo",
       "path": "full-protection/mihomo/full-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/mihomo/full-fallback.yaml",
-      "sha256": "e22a961721711cace8c86ed4973658508dfe5c69438c81225330dd2f0d1424df",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "a21c62ecfa03a99a7274b15bd92437d296b1a4150b9e79ecf63139cfde86a915",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2701,8 +2701,8 @@
       "target": "mihomo",
       "path": "full-protection/mihomo/full.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/mihomo/full.yaml",
-      "sha256": "1397e48e856e7e42f5a057ac079854dfa6503ebd27a7e75558ba4658cae6770c",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "4bd265c85fa78db1b68856384e387906301290793aa737467edfec9852cea377",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2718,8 +2718,8 @@
       "target": "mihomo",
       "path": "full-protection/mihomo/gfw-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/mihomo/gfw-fallback.yaml",
-      "sha256": "e91f308d27ed6eff99c053bf9bee3ad6c58aa60428b6d2c0105c8e892894ddb4",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "8fcee30df07232287978e9c5438af71e2b76785cbbd7ec274645baa1a17177b9",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -2734,8 +2734,8 @@
       "target": "mihomo",
       "path": "full-protection/mihomo/gfw.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/mihomo/gfw.yaml",
-      "sha256": "91f870f0c214de486303f601d83f84038dc8410844c47966e54701a03ee9ba6b",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "5ca7b07d7281dc74ae96f20a6b204c172962b07a243caf158645376ac5404c88",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -2750,8 +2750,8 @@
       "target": "mihomo",
       "path": "full-protection/mihomo/lite-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/mihomo/lite-fallback.yaml",
-      "sha256": "99d5e830741935eb957f5f41762df433bf1a9069a7101d238df0eb2fc6522990",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "ef521d5b3233a7b05d63cda60c06a31feb0207999af55d0d2c5bf6b6ff35066f",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2767,8 +2767,8 @@
       "target": "mihomo",
       "path": "full-protection/mihomo/lite.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/mihomo/lite.yaml",
-      "sha256": "08614c0b26dcda99e560a9c5939764a1c41f9d34db5f6a539367b359edfe9f1f",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "0feb16f531a3248eff8b94f977e4af9b30c187faccaa3649b69b30337eab14f7",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2784,8 +2784,8 @@
       "target": "mihomo",
       "path": "full-protection/mihomo/selfhosted-manual-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/mihomo/selfhosted-manual-fallback.yaml",
-      "sha256": "1c3d546f59021cb950d1854737e14256f627b9326d18caaf97786116cc420c31",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "13100bc503afcfdf7557a95280be80a3ac8a21dc842886b47fdcb49bfdaf2fc9",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2801,8 +2801,8 @@
       "target": "mihomo",
       "path": "full-protection/mihomo/selfhosted-provider-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/mihomo/selfhosted-provider-fallback.yaml",
-      "sha256": "ca8e39c81fac18b06948c0e1b06e84b2b3dc1208cba831e047ef4d49a06127b9",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "86b74ecd4ab6e8af45a25d5e836bb1add60f5b59a649d77042848cf5d5402507",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2818,8 +2818,8 @@
       "target": "mihomo",
       "path": "full-protection/mihomo/standard-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/mihomo/standard-fallback.yaml",
-      "sha256": "bad062e132218de737b1336b40fc48a7bb329e5bb7f18bb9ab7d01fcde32de32",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "7ce5b6399068b7c8a1932338a9703964041d31d6b84065dc3fa585e30bd262c4",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2835,8 +2835,8 @@
       "target": "mihomo",
       "path": "full-protection/mihomo/standard.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/mihomo/standard.yaml",
-      "sha256": "6c138856ffe60f4af2897f0a0036704e2e77db34cb4a0614d33a5dcafa68bb6a",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "2a8f111e0364386bf0a0714c0935684e94936c7f69fc7ecbba0fe12b2695753d",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2852,8 +2852,8 @@
       "target": "openclash",
       "path": "full-protection/openclash/full-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/openclash/full-fallback.yaml",
-      "sha256": "44dd456f99822d1722333ff2f2bdbd7bdf63bfa1ec90ecc3835335eecffd90ef",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "90b9525a54103d364bd1851085b05bd38c8df880945d3867df294644197e756c",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2869,8 +2869,8 @@
       "target": "openclash",
       "path": "full-protection/openclash/full.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/openclash/full.yaml",
-      "sha256": "7262920684a4e77b92d7545557a1ad56bcda62c52c5a4bf6e2f3d52a59932c04",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "18d7da4b838d77ed0913702ab0af89ebaa601a1b8608b9b765b20f105a2417de",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2886,8 +2886,8 @@
       "target": "openclash",
       "path": "full-protection/openclash/gfw-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/openclash/gfw-fallback.yaml",
-      "sha256": "1d584ddf267e0f16f217b6f1a711aff834a02ce51875cb2be826565c903286b5",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "e689a62ca8ab9703b8e16081bf28811b80af3e1f4d08823e6a13ade75ad1ed9a",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -2902,8 +2902,8 @@
       "target": "openclash",
       "path": "full-protection/openclash/gfw.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/openclash/gfw.yaml",
-      "sha256": "e70d781e2115dbae572e410b7c41d732ca73b4e6170d2bf01ed578710be57655",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "cf25d6f9be6743db1c426666a0f4172695b43451ac2b39ea34deac66d9542581",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "geosite"
@@ -2918,8 +2918,8 @@
       "target": "openclash",
       "path": "full-protection/openclash/lite-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/openclash/lite-fallback.yaml",
-      "sha256": "7829abc9815c939ffa62a769fbbed3b79e64b1566aad533db87fd7e410ab99d5",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "6af0ab71d2cfcd666b61211959de17f7c190338952e8a0772d2408dfa643be39",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2935,8 +2935,8 @@
       "target": "openclash",
       "path": "full-protection/openclash/lite.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/openclash/lite.yaml",
-      "sha256": "0e3bb43ebe5a9270f3f6d9cb50be0f11a0e4c60abb26010f86a792f3db040cd6",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "983182de2e46057cfe14c5a2565a271962c7a821711dbc68e2156c5df796a850",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2952,8 +2952,8 @@
       "target": "openclash",
       "path": "full-protection/openclash/selfhosted-manual-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/openclash/selfhosted-manual-fallback.yaml",
-      "sha256": "3472ed99268b65be9585d4893e4bca64c149f02beac8c7b961f471dd0b351b87",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "378b1982e127ab557cc7ef1f0c94864e1da79bba40a1eb663970bc9d4d2a554a",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2969,8 +2969,8 @@
       "target": "openclash",
       "path": "full-protection/openclash/selfhosted-provider-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/openclash/selfhosted-provider-fallback.yaml",
-      "sha256": "e43536372cdf49a12a5e7ae0ea8063d43bea18c59b85728be169ef34e9bf96ea",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "a3225f3880e182e1932a1ff596fc083c21119c8f2d6f8cb5579f0f5f09760779",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -2986,8 +2986,8 @@
       "target": "openclash",
       "path": "full-protection/openclash/standard-fallback.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/openclash/standard-fallback.yaml",
-      "sha256": "d20bc414695caebb845c343b10e11eb52f07151887b12655628ff629bcaeb036",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "8be5ec2f0b8833037f3701ca12270c8e3ef874bfd38dd89b847b9fa2210c6aa1",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -3003,8 +3003,8 @@
       "target": "openclash",
       "path": "full-protection/openclash/standard.yaml",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/openclash/standard.yaml",
-      "sha256": "ccffedc0108f6f7d8d889be2790912646e96b7ee0600a3b993c2a8c935a60b3f",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "27f49f1c0f04e2aa9ebb7ca6fc83bed447fb58fed1743d838654240ca8e764d2",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {},
       "capabilities": [
         "mrs",
@@ -3020,8 +3020,8 @@
       "target": "stash",
       "path": "full-protection/subconverter-stash/full-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter-stash/full-fallback.ini",
-      "sha256": "cfb4da816c4af7370a333301dc687803e7a16b11ddea1f1b651e3dc525e7ac2e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "a69111d7d0c3002de80b6bd63e963f27030ad8fe0b8eeca2fdb988d9aec6ff23",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -3039,8 +3039,8 @@
       "target": "stash",
       "path": "full-protection/subconverter-stash/full.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter-stash/full.ini",
-      "sha256": "c46ec6f0d52e1a26c51287785bedc4607e18a5643201bda382352d5854186168",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "181ea477fa9ac35431aa4658b52dc96b36a405c5d837a9f393f77e1b86ec236b",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -3058,8 +3058,8 @@
       "target": "stash",
       "path": "full-protection/subconverter-stash/gfw-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter-stash/gfw-fallback.ini",
-      "sha256": "a11411c7ff4c52fc113df3da5ae42f2b0ccd3e15b7d06b76c2184aabae7b85df",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "b1ac10ba76b5338c3eebb17d013f5117c871530547ef3d6511153a16c8d74ce0",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -3077,8 +3077,8 @@
       "target": "stash",
       "path": "full-protection/subconverter-stash/gfw.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter-stash/gfw.ini",
-      "sha256": "4e78c495e28c265bd12c3c2ea421c1030ccf2369a70fda48247262d373470fd5",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "bb5f20ef83174cf98ebc5f6002953f3b5d172384645d7c78128ef20afd0d6766",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -3096,8 +3096,8 @@
       "target": "stash",
       "path": "full-protection/subconverter-stash/lite-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter-stash/lite-fallback.ini",
-      "sha256": "ae5434f0f0632892efa43db04148b8d996592b7c5b5f014c32ee26b47883a0b4",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "54105d713bf216a6dde742b06e546afebf3b72bc9ae973cb92c7d059478d6c56",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -3115,8 +3115,8 @@
       "target": "stash",
       "path": "full-protection/subconverter-stash/lite.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter-stash/lite.ini",
-      "sha256": "6d0b1033fbee43251ff4189bd3c05c58f5d5d9d18bed7fa82625683dce24f58e",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "6c39c001810254bdfd5ed32808414a55b3717fc80782aa235345e598df9b3451",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -3134,8 +3134,8 @@
       "target": "stash",
       "path": "full-protection/subconverter-stash/standard-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter-stash/standard-fallback.ini",
-      "sha256": "abc3f63474b72b411af2ffeb2739b6f57bfbd727d0dbb92b8782267fd0fe0050",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "55103a590f2b94fae47585ef2c5b81d4bf373bc8477450f990cea11827988141",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -3153,8 +3153,8 @@
       "target": "stash",
       "path": "full-protection/subconverter-stash/standard.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter-stash/standard.ini",
-      "sha256": "4d0b36249bd43ba42fd2915f4fba16170be7b3dd49a3f846705ff9d4e660efe3",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "55ed46a5ee39e2356362772abf7c7a18a12912c92f396d2b61db664288cbdd2b",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false
@@ -3172,8 +3172,8 @@
       "target": "clash",
       "path": "full-protection/subconverter/full-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter/full-fallback.ini",
-      "sha256": "7a49c8639bbbd2957f7ae849b60367ae78e80df9d928b49c80cfff9fa7820b14",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "94a6e94e453a63e6779a5e649a0dbcf8e6b73c352ac2b3c232e919d34682ebf7",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -3193,8 +3193,8 @@
       "target": "clash",
       "path": "full-protection/subconverter/full.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter/full.ini",
-      "sha256": "1309777bf40f016d623c9c6c9ee35735ec71c78afb38ac69471e62b45cecc09a",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "258ba0eb6bcf3bcdcff188732207a69a45993e97db9082d9466796b4065c3e39",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -3214,8 +3214,8 @@
       "target": "clash",
       "path": "full-protection/subconverter/gfw-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter/gfw-fallback.ini",
-      "sha256": "cb6dae36ff9049e21c2a32e558c78ec0c6ba82946c04914a5d7601013d6f680c",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "0c36b79a02c3327eff60f861fa5f90b123c08d890e1938a3ff91be36bc2ae86f",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -3234,8 +3234,8 @@
       "target": "clash",
       "path": "full-protection/subconverter/gfw.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter/gfw.ini",
-      "sha256": "7f96c1c1c94cc6832f7260c47ebce3516288a1f625398a1267bff1b2d990c2d1",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "9971dd4468df7f4678444fab967c0e0bb51d073a4668126a588e1247998b566e",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -3254,8 +3254,8 @@
       "target": "clash",
       "path": "full-protection/subconverter/lite-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter/lite-fallback.ini",
-      "sha256": "b596ef4ae47e5c99c7b5aa06f07eaf7926c616d07a265b6375a98ee02d81968b",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "4192d9467ab4a089c03287a266931c465e8df27254e18e7f9a46f3c63bffdbc7",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -3275,8 +3275,8 @@
       "target": "clash",
       "path": "full-protection/subconverter/lite.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter/lite.ini",
-      "sha256": "a857fbc12bbcbb4765e281b24e56166603fded7e4c74d65b566fbe1298c9c403",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "0fd09266f5e532bc778e14ccfc692a10b6e05f8bfd9d0d37a964d9f3d0035a83",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -3296,8 +3296,8 @@
       "target": "clash",
       "path": "full-protection/subconverter/standard-fallback.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter/standard-fallback.ini",
-      "sha256": "f53044e68ef2a6c4eee82f756f0343ff458ab94068b72739005daa43cf23c7ed",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "6b7dee8f2bbb329a78c499dfcf11183736368222170ec2071fa5ecff9966f4be",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
@@ -3317,8 +3317,8 @@
       "target": "clash",
       "path": "full-protection/subconverter/standard.ini",
       "url": "https://raw.githubusercontent.com/hqw567/SubWeave-Rules/main/dist/full-protection/subconverter/standard.ini",
-      "sha256": "8d96d398aebe71c5263dbb9b49b0be260caf6e07fbdd653c16084872fb2c52f1",
-      "upstreamCommit": "a87df3f0ac17b08a970e541d3c68a27037dc7ddd",
+      "sha256": "5ecef9129971950db394be5d3acbee485163c8d1edfa4df5ff5e0ce4cb7008a9",
+      "upstreamCommit": "6daeb5b47ce835f0498c1ce3dd7ab62ba3e54e12",
       "requiredFlags": {
         "expand": false,
         "list": false,
