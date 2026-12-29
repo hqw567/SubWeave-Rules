@@ -45,6 +45,10 @@ CHECKSUMS = {
     'arm64': 'd81914387e0b28742465c3c6b648097d786efcb07af02fc5eae957f8911a9680',
 }
 SYNTHETIC_PROVIDER = 'https://example.com/converter-fixture.yaml'
+REGION_FIXTURES = {
+    '🇭🇰 香港节点': 'HK', '🇺🇸 美国节点': 'US', '🇯🇵 日本节点': 'JP',
+    '🇸🇬 新加坡节点': 'SG', '🇼🇸 台湾节点': 'TW', '🇰🇷 韩国节点': 'KR',
+}
 LIMIT = 16 * 1024 * 1024
 BEHAVIORS = {'clash-domain': 'domain', 'clash-ipcidr': 'ipcidr', 'clash-classic': 'classical'}
 BUILTINS = {'DIRECT', 'REJECT', 'REJECT-DROP', 'PASS', 'PASS-RULE', 'COMPATIBLE'}
@@ -57,7 +61,7 @@ class ConversionError(ValueError):
 def synthetic_sources() -> str:
     credential = base64.b64encode(b'aes-128-gcm:public-conversion-test-only').decode()
     nodes = [f'ss://{credential}@192.0.2.{index}:443#{region}-fixture'
-             for index, region in enumerate(('HK', 'US', 'JP', 'SG', 'TW', 'KR'), 1)]
+             for index, region in enumerate(REGION_FIXTURES.values(), 1)]
     return '|'.join(nodes + [SYNTHETIC_PROVIDER])
 
 
@@ -324,7 +328,7 @@ def validate_converted(config: dict, source: str, target: str, settings: dict) -
     if not node_names or not providers or any(provider.get('url') != SYNTHETIC_PROVIDER for provider in providers.values()):
         raise ConversionError('Synthetic nodes or synthetic remote provider did not survive conversion')
     for node in config.get('proxies', []):
-        if node.get('server') not in {f'192.0.2.{index}' for index in range(1, 7)}:
+        if node.get('server') not in {f'192.0.2.{index}' for index in range(1, len(REGION_FIXTURES) + 1)}:
             raise ConversionError('Converted output unexpectedly contains a non-fixture node')
     primary = next((name for name in ('🚀 手动选择', '🚀 故障转移') if name in names), None)
     ads = settings.get('filter', {})
@@ -341,6 +345,9 @@ def validate_converted(config: dict, source: str, target: str, settings: dict) -
             raise ConversionError('Converted strategy group contains an unresolved reference')
         if {'PASS', 'PASS-RULE'} & set(group.get('proxies', [])):
             raise ConversionError('Converted groups must not reintroduce PASS policies')
+        region = REGION_FIXTURES.get(group['name'])
+        if region and group.get('proxies') != [f'{region}-fixture']:
+            raise ConversionError(f'Converted {region} region must contain only its matching synthetic node')
     graph = {group['name']: [name for name in group.get('proxies', []) if name in names] for group in groups}
     visiting, visited = set(), set()
     def visit(name):

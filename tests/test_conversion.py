@@ -59,6 +59,19 @@ class ConversionContractTests(unittest.TestCase):
             with self.subTest(target=target):
                 checker.validate_converted(converted(target), template(target), target, SETTINGS)
 
+    def test_regional_group_must_select_only_its_own_fixture(self):
+        name = '🇭🇰 香港节点'
+        source = template('stash').replace('custom_proxy_group=Proxy', f'custom_proxy_group={name}`select`HK\ncustom_proxy_group=Proxy')
+        config = converted('stash')
+        config['proxies'].append({'name': 'US-fixture', 'server': '192.0.2.2'})
+        group = {'name': name, 'type': 'select', 'proxies': ['HK-fixture']}
+        config['proxy-groups'].insert(1, group)
+        checker.validate_converted(config, source, 'stash', SETTINGS)
+        for members in ([], ['US-fixture'], ['HK-fixture', 'US-fixture']):
+            group['proxies'] = members
+            with self.subTest(members=members), self.assertRaisesRegex(ValueError, 'region'):
+                checker.validate_converted(config, source, 'stash', SETTINGS)
+
     def test_all_six_direct_exceptions_must_precede_ads(self):
         for change in ('drop', 'reorder'):
             config = converted()

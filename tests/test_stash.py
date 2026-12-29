@@ -1,13 +1,14 @@
 """Stash projections preserve routing intent and reject unsupported user rules."""
 
 from pathlib import Path
+import re
 import sys
 import unittest
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from stash_support import build_stash_ini
+from stash_support import _selector, build_stash_ini
 from rules import STASH_INI_VARIANTS
 
 
@@ -28,6 +29,48 @@ def source(*rules):
 
 
 class StashProjectionTests(unittest.TestCase):
+    def test_low_multiplier_matches_both_upstream_spellings_and_fractional_rates(self):
+        for selector in (
+            r"(低倍率|低倍|(?<![\d\.])0?\.\d+(?![0-9])(?:x|倍)?|倍率[:： ]?0?\.\d+)",
+            r"(?i)(?:低倍|(?<![\d.])0?\.\d+(?![0-9])(?:x|倍)?|倍率[:： ]?0?\.\d+)",
+        ):
+            with self.subTest(selector=selector):
+                pattern = _selector("🐢 低倍率节点", selector, False)
+                for label in ("低倍率", "低倍", "HK 0.5x", "倍率：.2", ".3倍"):
+                    self.assertRegex(label, pattern)
+                for label in ("US 1.5x", "HK 10.5倍", "192.0.2.1"):
+                    self.assertNotRegex(label, pattern)
+        self.assertEqual(_selector("🐢 低倍率节点", "低倍", False), "低倍")
+        for unexpected in (".*", "^(?!.*低倍).*$"):
+            with self.subTest(selector=unexpected), self.assertRaises(ValueError):
+                _selector("🐢 低倍率节点", unexpected, False)
+
+    def test_region_boundaries_are_not_whole_group_exclusions(self):
+        selector = "(?i)(?:香港|(?<![a-z])(?:HK|HKG)(?![a-z]))"
+        pattern = _selector("🇭🇰 香港节点", selector, False)
+        for label in ("hk", "HKG-1", "节点 HK02", "香港"):
+            self.assertRegex(label, pattern)
+        for label in ("US", "SHK", "HKEX"):
+            self.assertNotRegex(label, pattern)
+        exclusion = "(?i)^(?!.*(?:香港|(?<![a-z])(?:HK|HKG)(?![a-z]))).*$"
+        self.assertIsNone(_selector("🍎 苹果服务", exclusion, True))
+        self.assertEqual(_selector("🌐 其他地区", exclusion, False), ".*")
+        with self.assertRaises(ValueError):
+            _selector("🇭🇰 香港节点", "HK(?!unknown)", False)
+
+    def test_full_region_filters_avoid_ambiguous_names(self):
+        for name, selector, positive, negative in (
+            ("🇯🇵 日本节点", "(?<!尼|-)日", "东京 日01", "尼日利亚"),
+            ("🇸🇬 新加坡节点", "(?<!隆)坡", "新加坡", "吉隆坡"),
+            ("🇬🇧 英国节点", r"(?<![a-z0-9])(?<!\d )GB(?![a-z])", "London GB", "剩余 20 GB"),
+            ("🇫🇷 法国节点", "(?i)(?:巴黎|^(?!.*Frankfurt).*(?<![a-z])(?:FRA)(?![a-z]))", "FRA-01", "DE Frankfurt FRA"),
+            ("🇷🇺 俄罗斯节点", "(?<!白)俄(?!勒[冈岡])", "俄罗斯", "俄勒冈"),
+        ):
+            with self.subTest(group=name):
+                pattern = re.compile(_selector(name, selector, False))
+                self.assertRegex(positive, pattern)
+                self.assertNotRegex(negative, pattern)
+
     def test_geosite_and_business_geoip_become_typed_mrs_with_options(self):
         template = source(
             "ruleset=DIRECT,[]GEOSITE,category-games@cn",

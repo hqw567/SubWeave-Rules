@@ -129,21 +129,43 @@ def _project_rule(line: str, direct_source: str, ads_url: str | None) -> list[st
     raise ValueError("Unmapped classical provider in Stash template")
 
 
+# Stash filters only need a match, so individual alternatives can consume
+# boundary characters in place of lookaround assertions.
+_PORTABLE_BOUNDARIES = {
+    "(?<![a-z])": "(?:^|[^a-z])",
+    "(?![a-z])": "(?:$|[^a-z])",
+    r"(?<![a-z0-9])(?<!\d )GB": r"(?:^|[^a-z0-9 ]|(?:^|\D) )GB",
+    "(?<!尼|-)日": "(?:^|[^尼-])日",
+    "(?<!隆)坡": "(?:^|[^隆])坡",
+    "(?<!白)俄": "(?:^|[^白])俄",
+    "(?!勒[冈岡])": "(?:$|[^勒]|勒(?:$|[^冈岡]))",
+    # Both upstream spellings of the decimal rate exclude parts of 1.5 or 10.5.
+    r"(?<![\d\.])0?\.": r"(?:^|[^\d.])0?\.",
+    r"(?<![\d.])0?\.": r"(?:^|[^\d.])0?\.",
+    r"\d+(?![0-9])(?:x|倍)?": r"\d+(?:x|倍)?",
+}
+
+
 def _selector(name: str, selector: str, has_auto: bool) -> str | None:
     if selector.startswith("[]"):
         if selector[2:] in {"PASS", "PASS-RULE", "COMPATIBLE"}:
             raise ValueError("Unsupported built-in Stash group member")
         return selector
-    if name == "🐢 低倍率节点":
-        if "低倍率" not in selector or "(?<" not in selector:
-            raise ValueError("Unexpected low-multiplier selector in Stash source")
-        return "(低倍率|低倍)"
-    if "(?!" in selector:
+    exclusion = selector.startswith(("^(?!.*", "(^(?!.*", "(?i)^(?!.*"))
+    if name == "🐢 低倍率节点" and ("低倍" not in selector or exclusion):
+        raise ValueError("Unexpected low-multiplier selector in Stash source")
+    if exclusion:
         return None if has_auto and name != "🌐 其他地区" else ".*"
     value = selector.replace("[A-Za-z]{2,}", "[A-Za-z][A-Za-z]+")
-    for unsupported in ("|(?<!尼|-)日", "(?<!白)俄罗斯|", "(?<!白)俄|"):
-        value = value.replace(unsupported, "")
-    if "(?<" in value or "," in value or any(ord(c) < 32 for c in value):
+    # FRA also means Frankfurt. Without a whole-name exclusion, accept the
+    # ambiguous code only as a standalone label with an optional node number.
+    if name == "🇫🇷 法国节点":
+        regions, guard, suffix = value.partition("|^(?!.*")
+        if guard and suffix.endswith(").*(?<![a-z])(?:FRA)(?![a-z]))"):
+            value = regions + r"|^FRA(?:[-_ ]?\d+)?$)"
+    for assertion, portable in _PORTABLE_BOUNDARIES.items():
+        value = value.replace(assertion, portable)
+    if any(token in value for token in ("(?<", "(?!", "(?=", ",")) or any(ord(c) < 32 for c in value):
         raise ValueError("Unmapped non-portable Stash node selector")
     return value
 

@@ -8,6 +8,8 @@ Mihomo、OpenClash 使用 `target=clash` 与 `dist/<方案>/subconverter/<版本
 
 新建现代配置建议使用完整配置、保留规则集合和 Clash 新字段；连接参数按订阅/内核能力继承。需要 MRS 或 Stash 的模板应使用通过对应检查的增强后端。转换器对格式的限制与客户端自身支持范围是两个边界。
 
+Stash 模板会改写地区和低倍率筛选表达式。Full 系列的低倍率组支持「低倍」、`0.5x`、`.3倍` 等名称。为避免把法兰克福节点归入法国组，缩写 `FRA` 仅匹配独立名称或带编号的名称（如 `FRA-01`）。带其他描述的法国节点可用 `FR`、`France` 或「法国」标注。
+
 ## 本地 YAML
 
 `dist/<方案>/mihomo/` 包含独立运行配置；`dist/<方案>/openclash/` 用于 OpenClash。自托管模板需要按 `config/secrets.example.yaml` 填写相应的订阅或节点信息。
