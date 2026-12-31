@@ -582,6 +582,27 @@ rule-providers:
     url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash-Classical-No.Unwelcome.yaml
     path: ./rule_provider/awavenue-ads-privacy.yaml
     interval: 86400
+  Broker:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/forecho/broker-rules/main/rule/Clash/Broker.yaml
+    path: ./rule_provider/Broker.yaml
+    interval: 86400
+  Bank:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/forecho/broker-rules/main/rule/Clash/Bank.yaml
+    path: ./rule_provider/Bank.yaml
+    interval: 86400
+  Topstep:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/forecho/broker-rules/main/rule/Clash/Topstep.yaml
+    path: ./rule_provider/Topstep.yaml
+    interval: 86400
 rules:
 - DOMAIN,qlxft.ourduda.com,DIRECT
 - DOMAIN-SUFFIX,neolive.kr,DIRECT
@@ -591,6 +612,9 @@ rules:
 - DOMAIN,www.wellcee.com,DIRECT
 - DOMAIN-SUFFIX,bilalipay.com,DIRECT
 - RULE-SET,awavenue-ads-privacy,🛡️ 秋风过滤
+- RULE-SET,Broker,🚀 故障转移
+- RULE-SET,Bank,🎯 全球直连
+- RULE-SET,Topstep,🎯 全球直连
 - GEOSITE,private,🎯 全球直连
 - GEOIP,private,🎯 全球直连,no-resolve
 - RULE-SET,Custom_Direct_Domain,🎯 全球直连

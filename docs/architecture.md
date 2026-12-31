@@ -6,12 +6,13 @@
 - `rules/custom.yaml`：全局、格式、模板专属扩展。
 - `config/settings.yaml`：过滤组与缓存名称前缀、更新间隔。
 - `scripts/filter_profiles.py`：五种方案的统一定义。
+- `scripts/finance_rules.py` 为各方案提供相同的金融分流顺序、平台对应的远程规则地址和已有策略组映射。
 - `scripts/rules.py`：组合、完整/部分构建、同步及私有渲染。
 - `scripts/ini_support.py`：在原始 INI 上合并扩展。
 - `scripts/stash_support.py`：对固定转换器的 Stash 目标进行必要映射。
 - `scripts/catalog_support.py`：v2 公开目录。
 
-默认生成 5 × (10 OpenClash YAML＋10 Mihomo YAML＋8 Clash INI＋8 Stash INI) = 180 份。每个方案的 Provider 名称带方案后缀；custom-only 不生成该 Provider。
+默认生成 5 × (10 OpenClash YAML＋10 Mihomo YAML＋8 Clash INI＋8 Stash INI) = 180 份。原生 YAML 中的秋风 Provider 名称带方案后缀，custom-only 省略秋风。金融规则集在各方案间复用。
 
 公共构建只使用占位符；私有渲染必须在 `.local` 下，拒绝逃逸路径、符号链接跳转和公开输出目录。同步失败保留旧快照，构建先在临时目录完成后再替换。部分构建保留其他有效产物，并分别记录源版本；没有旧目录迁移逻辑。
 

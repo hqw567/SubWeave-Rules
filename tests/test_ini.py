@@ -7,6 +7,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+from finance_rules import finance_rulesets
 from ini_support import build_ini
 
 
@@ -19,6 +20,12 @@ SETTINGS = {"filter": {
 
 
 class IniCompositionTests(unittest.TestCase):
+    def test_financial_rules_require_the_upstream_direct_group(self):
+        primary = "🚀 手动选择"
+        source = f"[custom]\ncustom_proxy_group={primary}`select`[]DIRECT\nruleset={primary},[]FINAL\n"
+        with self.assertRaisesRegex(ValueError, "unknown policy"):
+            build_ini(source, {}, SETTINGS, primary, rulesets=finance_rulesets(primary))
+
     def test_ad_selector_is_last_inside_custom_and_rule_priority_is_preserved(self):
         for primary in ("🚀 手动选择", "🚀 故障转移"):
             with self.subTest(primary=primary):

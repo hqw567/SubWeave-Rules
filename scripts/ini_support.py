@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import re
 
+from finance_rules import ClassicalRuleSet
+
 
 _SECTION = re.compile(r"^[ \t]*\[([^\]\r\n]+)\][ \t]*$")
 _GROUP = re.compile(r"^[ \t]*custom_proxy_group[ \t]*=[ \t]*([^`\r\n]+)`")
@@ -54,7 +56,8 @@ def _convert_rule(rule: object, policies: set[str], proxy_group: str) -> str:
     return f"ruleset={policy},[]{rule_type},{payload}{suffix}"
 
 
-def build_ini(source_text: str, personal: dict, settings: dict, proxy_group: str) -> str:
+def build_ini(source_text: str, personal: dict, settings: dict, proxy_group: str,
+              *, rulesets: tuple[ClassicalRuleSet, ...] = ()) -> str:
     """Prepend personal/advertising rules and an ad selector to an upstream INI.
 
     Every original character, line ending, comment, option and group stays in
@@ -121,6 +124,10 @@ def build_ini(source_text: str, personal: dict, settings: dict, proxy_group: str
             raise ValueError("Personal before_filter and after_filter values must be lists.")
         rule_parts[key] = [_convert_rule(rule, policies, proxy_group) for rule in rules]
     added_rules = rule_parts["before_filter"] + ad_rule + rule_parts["after_filter"]
+    for item in rulesets:
+        if item.policy not in policies:
+            raise ValueError("Additional INI ruleset references an unknown policy")
+        added_rules.append(f"ruleset={item.policy},clash-classic:{item.url},{item.interval}")
     if not added_rules and ad_group is None:
         return source_text
 

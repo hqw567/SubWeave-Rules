@@ -6,7 +6,7 @@
 
 | 方案 | 标识 | 内容 |
 | --- | --- | --- |
-| 仅自定义扩展 | `custom-only` | 基础分流＋自定义规则，不加载秋风，不添加过滤策略组 |
+| 仅自定义扩展 | `custom-only` | 基础分流＋金融分流＋自定义规则，不加载秋风，不添加过滤策略组 |
 | 纯广告（默认） | `ads-only` | 广告 |
 | 完整防护 | `full-protection` | 广告＋隐私＋不受欢迎 |
 | 广告＋不受欢迎 | `ads-unwanted` | 保留隐私统计与遥测相关连接 |
@@ -14,7 +14,11 @@
 
 秋风四种订阅来自官方 Clash Classical YAML；其中“不受欢迎”包括强制更新、P2P/PCDN、推送、云控等连接，拦截可能影响对应功能。[官方说明](https://github.com/TG-Twilight/AWAvenue-Ads-Rule#订阅规则)
 
-每种方案使用独立的规则集名称与缓存路径。四种秋风方案都支持在末尾的「🛡️ 秋风过滤」组选择 `REJECT` 或当前主策略组。
+四种秋风方案使用独立的过滤规则集名称与缓存路径，都支持在末尾的「🛡️ 秋风过滤」组选择 `REJECT` 或当前主策略组。
+
+## 金融分流
+
+五种方案都引用 [forecho/broker-rules](https://github.com/forecho/broker-rules)，复用已有策略组。券商（Broker）跟随「🚀 手动选择」，故障转移版跟随「🚀 故障转移」。银行（Bank）和 Topstep 使用「🎯 全球直连」。客户端每 24 小时更新这三份规则集。[匹配优先级与调整方法](docs/usage.md#金融分流)
 
 ## 正式模板
 
@@ -77,7 +81,7 @@ after_filter:
   - DOMAIN-SUFFIX,proxy.example,@proxy
 ```
 
-顺序为：强制例外 → 所选秋风方案（如启用）→ 一般自定义规则 → Aethersailor。`@proxy` 随模板解析为主策略组，`@direct` 为 DIRECT，`@reject` 为 REJECT。支持按 `formats.yaml / ini / stash` 和 `variants.<版本>` 扩展。
+匹配顺序为强制例外 → 所选秋风方案（如启用）→ 一般自定义规则 → Broker → Bank → Topstep → Aethersailor。`@proxy` 随模板解析为主策略组，`@direct` 为 DIRECT，`@reject` 为 REJECT。支持按 `formats.yaml / ini / stash` 和 `variants.<版本>` 扩展。
 
 `config/settings.yaml` 只配置过滤组名称、Provider 名称前缀和更新间隔；规则 URL 由方案统一决定。旧 `ads` 配置块及 `before_ads / after_ads` 字段不再接受。
 

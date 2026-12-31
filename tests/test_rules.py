@@ -75,6 +75,23 @@ def settings_fixture() -> dict:
 
 
 class CompositionTests(unittest.TestCase):
+    def test_finance_reuses_groups_and_respects_explicit_overrides(self):
+        upstream = upstream_fixture()
+        upstream["proxy-groups"].append({"name": "🎯 全球直连", "type": "select", "proxies": ["DIRECT"]})
+        custom = {"after_filter": ["DOMAIN,wise.com,@proxy"]}
+        rulesets = generator.finance_rulesets("🚀 手动选择")
+        plain = generator.build_config(upstream, custom, settings_fixture())
+        result = generator.build_config(upstream, custom, settings_fixture(), rulesets=rulesets)
+        self.assertEqual(result["proxy-groups"], plain["proxy-groups"])
+        self.assertEqual(result["rules"][1:5], [
+            "DOMAIN,wise.com,🚀 手动选择", "RULE-SET,Broker,🚀 手动选择",
+            "RULE-SET,Bank,🎯 全球直连", "RULE-SET,Topstep,🎯 全球直连",
+        ])
+        self.assertEqual(result["rules"][5:], upstream["rules"])
+        upstream["rule-providers"]["Broker"] = {}
+        with self.assertRaisesRegex(ValueError, "provider name already exists"):
+            generator.build_config(upstream, custom, settings_fixture(), rulesets=rulesets)
+
     def test_personal_rules_have_precedence_without_losing_upstream(self):
         upstream = upstream_fixture()
         snapshot = copy.deepcopy(upstream)

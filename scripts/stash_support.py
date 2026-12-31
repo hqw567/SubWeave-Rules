@@ -10,6 +10,7 @@ from __future__ import annotations
 import re
 from urllib.parse import quote, urlsplit, urlunsplit
 
+from finance_rules import ClassicalRuleSet
 from ini_support import build_ini
 
 
@@ -71,7 +72,7 @@ def _remote(policy: str, behavior: str, url: str, interval="28800", no_resolve=F
     return f"ruleset={policy},{behavior}:{url},{interval}" + ("|no-resolve" if no_resolve else "")
 
 
-def _project_rule(line: str, direct_source: str, ads_url: str | None) -> list[str]:
+def _project_rule(line: str, direct_source: str, classical_urls: set[str]) -> list[str]:
     try:
         policy, specification = line.removeprefix("ruleset=").split(",", 1)
     except ValueError:
@@ -111,7 +112,7 @@ def _project_rule(line: str, direct_source: str, ads_url: str | None) -> list[st
     if behavior != "clash-classic":
         raise ValueError("Unsupported Stash rule-provider format")
     filename = urlsplit(url).path.rsplit("/", 1)[-1]
-    if url == ads_url or filename == "Custom_Port_Direct.yaml":
+    if url in classical_urls or filename == "Custom_Port_Direct.yaml":
         return [line]
     if filename in _IP_FILES:
         result = [_remote(policy, "clash-ipcidr", _renamed_url(url, _IP_FILES[filename]), interval, True)]
@@ -235,11 +236,14 @@ def _proxy_entry(text: str, primary: str, ad_name: str | None) -> str:
     return text[:insertion] + separator + entry + newline + text[insertion:]
 
 
-def build_stash_ini(source_text: str, personal: dict, settings: dict, proxy_group: str, direct_source_text: str) -> str:
+def build_stash_ini(source_text: str, personal: dict, settings: dict, proxy_group: str, direct_source_text: str,
+                    *, rulesets: tuple[ClassicalRuleSet, ...] = ()) -> str:
     """Inject personal/ad policy, then render explicit Stash compatibility mappings."""
     _personal_supported(personal)
-    composed = build_ini(source_text, personal, settings, proxy_group)
-    ads_url = settings.get("filter", {}).get("url") if settings.get("filter", {}).get("enabled") else None
+    composed = build_ini(source_text, personal, settings, proxy_group, rulesets=rulesets)
+    classical_urls = {item.url for item in rulesets}
+    if settings.get("filter", {}).get("enabled"):
+        classical_urls.add(settings["filter"]["url"])
     ad_name = settings.get("filter", {}).get("group") if settings.get("filter", {}).get("enabled") else None
     composed = _proxy_entry(composed, proxy_group, ad_name)
     newline_match = re.search(r"\r\n|\n|\r", composed)
@@ -252,7 +256,7 @@ def build_stash_ini(source_text: str, personal: dict, settings: dict, proxy_grou
         if section:
             in_custom = section[1].lower() == "custom"
         if in_custom and stripped.startswith("ruleset="):
-            replacements = _project_rule(stripped, direct_source_text, ads_url)
+            replacements = _project_rule(stripped, direct_source_text, classical_urls)
         elif in_custom and stripped.startswith("custom_proxy_group="):
             replacements = [_project_group(stripped)]
         else:

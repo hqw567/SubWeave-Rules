@@ -22,6 +22,7 @@ from urllib.request import Request, urlopen
 import yaml
 from catalog_support import catalog_text
 from filter_profiles import DEFAULT_PROFILE, FILTER_PROFILES, select_profiles, profile_settings
+from finance_rules import ClassicalRuleSet, finance_rulesets
 
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = 'Aethersailor/Custom_OpenClash_Rules'
@@ -150,7 +151,8 @@ def _filter_config(settings: dict) -> dict:
     return ads
 
 
-def build_config(upstream: dict, personal: dict, settings: dict, runtime: dict | None = None) -> dict:
+def build_config(upstream: dict, personal: dict, settings: dict, runtime: dict | None = None,
+                 *, rulesets: tuple[ClassicalRuleSet, ...] = ()) -> dict:
     base = copy.deepcopy(upstream)
     primary = _primary(base)
     ads = _filter_config(settings)
@@ -179,6 +181,16 @@ def build_config(upstream: dict, personal: dict, settings: dict, runtime: dict |
             'path': './rule_provider/' + ads['name'] + '.yaml', 'interval': ads['interval'],
         }
         added = [f"RULE-SET,{ads['name']},{ads['group']}"]
+    for item in rulesets:
+        validate_public_url(item.url)
+        providers = base.setdefault('rule-providers', {})
+        if item.name in providers:
+            raise ValueError('Additional rule provider name already exists')
+        providers[item.name] = {
+            'type': 'http', 'behavior': 'classical', 'format': 'yaml', 'url': item.url,
+            'path': f'./rule_provider/{item.name}.yaml', 'interval': item.interval,
+        }
+        after.append(f'RULE-SET,{item.name},{item.policy}')
     base['rules'] = before + added + after + base['rules']
     validate_config(base)
     return base
@@ -286,6 +298,7 @@ def prepare_outputs(root: Path, vendor_dir: Path | None = None, subscription_url
     runtime = load_yaml(root / 'templates/mihomo-runtime.yaml') if yaml_variants and 'mihomo' in platforms else None
     needed = set(yaml_variants) | set(ini_variants) | set(stash_variants)
     upstreams = {slug: load_yaml(vendor / (VARIANTS[slug] + '.yaml')) for slug in needed}
+    primary = {slug: _primary(source) for slug, source in upstreams.items()}
     ini_sources = {}
     for slug, stem in {**ini_variants, **stash_variants}.items():
         with (vendor / (stem + '.ini')).open(encoding='utf-8', newline='') as handle:
@@ -301,13 +314,16 @@ def prepare_outputs(root: Path, vendor_dir: Path | None = None, subscription_url
         for slug in yaml_variants:
             rules = _personal_for(personal, slug, 'yaml')
             for client in platforms:
-                config = build_config(upstreams[slug], rules, options, runtime if client == 'mihomo' else None)
+                config = build_config(upstreams[slug], rules, options, runtime if client == 'mihomo' else None,
+                                      rulesets=finance_rulesets(primary[slug]))
                 outputs[f'{profile}/{client}/{slug}.yaml'] = header + yaml.safe_dump(config, allow_unicode=True, sort_keys=False, width=160)
         for slug in ini_variants:
-            ini = build_ini(ini_sources[slug], _personal_for(personal, slug, 'ini'), options, _primary(upstreams[slug]))
+            ini = build_ini(ini_sources[slug], _personal_for(personal, slug, 'ini'), options, primary[slug],
+                            rulesets=finance_rulesets(primary[slug]))
             outputs[f'{profile}/subconverter/{slug}.ini'] = header.replace('# ', '; ') + ini
         for slug in stash_variants:
-            ini = build_stash_ini(ini_sources[slug], _personal_for(personal, slug, 'stash'), options, _primary(upstreams[slug]), direct_source)
+            ini = build_stash_ini(ini_sources[slug], _personal_for(personal, slug, 'stash'), options,
+                                  primary[slug], direct_source, rulesets=finance_rulesets(primary[slug], stash=True))
             outputs[f'{profile}/subconverter-stash/{slug}.ini'] = header.replace('# ', '; ') + ini
     return outputs
 

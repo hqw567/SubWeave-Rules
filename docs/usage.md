@@ -40,6 +40,20 @@ variants:
 
 INI 和 Stash 对自定义规则类型有各自的可移植范围；不支持的规则会报错，不静默删除。自定义规则不能提前加入 MATCH/FINAL 截断上游分流。
 
+## 金融分流
+
+所有方案都引用 [forecho/broker-rules](https://github.com/forecho/broker-rules) 的三份远程规则集。Mihomo 和 OpenClash 使用 Clash 版，Stash 使用 Stash 版，更新间隔为 86400 秒。首次启用时，客户端需要能下载这些规则集。
+
+| 匹配顺序 | 规则集 | 使用的策略组 |
+| --- | --- | --- |
+| 1 | Broker（券商） | 🚀 手动选择，故障转移版使用 🚀 故障转移 |
+| 2 | Bank（银行） | 🎯 全球直连 |
+| 3 | Topstep | 🎯 全球直连 |
+
+规则按首次命中生效。三份清单位于 `after_filter` 之后、Aethersailor 基础分流之前。Broker 中有两个具体子域名也在 Bank 的 `appsflyersdk.com` 后缀范围内，因此先匹配 Broker。秋风过滤仍优先处理命中的统计和广告域名。
+
+切换「🚀 手动选择」会同时改变券商和其他使用该组的连接出口。如需单独调整某个域名，在 `after_filter` 中添加例外并重新构建。需要优先于秋风时，使用 `before_filter`。
+
 ## 过滤方案
 
 - custom-only：不添加秋风 Provider、过滤规则或过滤策略组。

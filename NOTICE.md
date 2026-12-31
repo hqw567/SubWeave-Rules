@@ -8,4 +8,6 @@
 
 广告规则引用 [TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) 的四种方案的 Classical YAML（纯广告、完整防护、广告＋隐私、广告＋不受欢迎），由运行客户端按周期获取。本仓库未复制广告名单；它独立遵循其项目的 GPL-3.0 许可。
 
+金融分流引用 [forecho/broker-rules](https://github.com/forecho/broker-rules) 的 Clash 和 Stash 版 Broker、Bank、Topstep。客户端从上游获取清单。仓库仅保存远程地址与分流映射，清单遵循上游的 AGPL-3.0 许可。
+
 本项目与上述维护者及 Mihomo/OpenClash 官方不存在官方支持或背书关系。

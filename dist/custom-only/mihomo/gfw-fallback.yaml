@@ -80,7 +80,28 @@ proxy-groups:
   interval: 300
   proxies:
   - DIRECT
-rule-providers: {}
+rule-providers:
+  Broker:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/forecho/broker-rules/main/rule/Clash/Broker.yaml
+    path: ./rule_provider/Broker.yaml
+    interval: 86400
+  Bank:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/forecho/broker-rules/main/rule/Clash/Bank.yaml
+    path: ./rule_provider/Bank.yaml
+    interval: 86400
+  Topstep:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/forecho/broker-rules/main/rule/Clash/Topstep.yaml
+    path: ./rule_provider/Topstep.yaml
+    interval: 86400
 rules:
 - DOMAIN,qlxft.ourduda.com,DIRECT
 - DOMAIN-SUFFIX,neolive.kr,DIRECT
@@ -89,6 +110,9 @@ rules:
 - DOMAIN-SUFFIX,agentsmirror.com,DIRECT
 - DOMAIN,www.wellcee.com,DIRECT
 - DOMAIN-SUFFIX,bilalipay.com,DIRECT
+- RULE-SET,Broker,🚀 故障转移
+- RULE-SET,Bank,🎯 全球直连
+- RULE-SET,Topstep,🎯 全球直连
 - GEOSITE,gfw,🚀 故障转移
 - GEOIP,telegram,🚀 故障转移,no-resolve
 - GEOIP,facebook,🚀 故障转移,no-resolve
