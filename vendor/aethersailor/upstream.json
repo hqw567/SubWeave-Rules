@@ -1,6 +1,6 @@
 {
   "repository": "Aethersailor/Custom_OpenClash_Rules",
-  "commit": "a631647b1cdabd5121ea5b431d17149ac66bbf23",
+  "commit": "8e3a90ee6e82148a80b847bf9aa4701964758e67",
   "files": {
     "Custom_Clash.ini": "f7892c7ad28c1d84ab983de780cf978bd846e0c10c919eca3aaba9858a3fb265",
     "Custom_Clash.yaml": "19965e3a08f1ff0d8bb5ded46322de0a27d0d80022ec289d35935ba3097b9bf3",
@@ -20,7 +20,7 @@
     "Custom_Clash_Lite_Fallback.yaml": "4408457dee64095f961718335050ef003edfe8321dd80562488836454b27a7e0",
     "Custom_Clash_Selfhosted_Manual_Fallback.yaml": "14ae7d62da620ae217fc14712c527cfd516aebe63c30f978da2370f9a51de532",
     "Custom_Clash_Selfhosted_Provider_Fallback.yaml": "dc2da4c409416e1e33527167fc831e0471df1ced1aec9c9197b21d097c2284b0",
-    "Custom_Direct.list": "0c83bac2433edfe9071f2ad57346b98a8feacba18f876502f4e9dbcf994677ad",
+    "Custom_Direct.list": "57bf770052d774fe917960a0d20852f11481200dcd5fcea434b36fb663347874",
     "LICENSE": "da89f9867822be4b8adb1e601d9e9226c195016c6508015eb7593e68ead0c98a"
   }
 }
